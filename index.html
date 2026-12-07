@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("pardis-theme") === "light" ? "light" : "dark";
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
+    <title>Pardis Aghamohammadrafi — مهندسی کامپیوتر، پایتون و یادگیری ماشین</title>
+    <meta
+      name="description"
+      content="سایت شخصی پردیس آقامحمدرفیع: دانشجوی مهندسی کامپیوتر دانشگاه آزاد خوراسگان اصفهان، پایتون، تحلیل داده و یادگیری ماشین."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Pardis Aghamohammadrafi — مهندسی کامپیوتر و پایتون" />
+    <meta
+      property="og:description"
+      content="پروژه‌های پایتون و یادگیری ماشین، مسیر یادگیری و راه‌های تماس."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">پ</span>
+          <span class="brand-text">
+            <strong>Pardis Aghamohammadrafi</strong>
+            <span>مهندسی کامپیوتر · پایتون</span>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          منو
+        </button>
+
+        <nav class="nav-panel" id="site-nav" aria-label="ناوبری اصلی">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html" aria-current="page">خانه</a></li>
+            <li><a class="nav-link" href="about.html">درباره من</a></li>
+            <li><a class="nav-link" href="projects.html">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="courses.html">یادگیری</a></li>
+            <li><a class="nav-link" href="cv.html">رزومه</a></li>
+          </ul>
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-pressed="false"
+            aria-label="تغییر پوسته‌ی روشن و تیره"
+          >
+            <span class="icon" aria-hidden="true"></span>
+            <span data-theme-label>پوسته‌ی روشن</span>
+          </button>
+          <a class="btn btn-primary btn-sm header-cta" href="contact.html">تماس</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow" data-en="Computer engineering · Python · machine learning"
+              >مهندسی کامپیوتر · پایتون · یادگیری ماشین</span
+            >
+            <h1 data-en="Pardis Aghamohammadrafi">پردیس آقامحمدرفیع</h1>
+            <span class="hero-name-latin">Python developer · machine learning</span>
+            <p
+              class="lead"
+              data-en="Computer engineering student at Azad University, Khorasgan campus in Isfahan. I build projects with Python to learn the language deeply and I am working through machine learning step by step. My long-term goal is medical computer vision and a master's in artificial intelligence."
+            >
+              دانشجوی مهندسی کامپیوتر دانشگاه آزاد اسلامی خوراسگان اصفهان. با پایتون پروژه می‌سازم
+              تا زبان را عمیق یاد بگیرم و یادگیری ماشین را قدم‌به‌قدم پیش می‌برم؛ هدف بلندمدت‌ام
+              بینایی ماشین پزشکی و تحصیل در ارشد هوش مصنوعی است.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="projects.html" data-en="See the projects"
+                >پروژه‌ها را ببین</a
+              >
+              <a class="btn btn-ghost" href="about.html" data-en="About me">درباره من</a>
+            </div>
+            <div class="hero-meta">
+              <span data-en="Isfahan, Iran">اصفهان، ایران</span>
+              <span data-en="Azad University, Khorasgan">دانشگاه آزاد خوراسگان</span>
+              <span>aghamohammadrafipardis@gmail.com</span>
+            </div>
+          </div>
+
+          <div class="term" aria-hidden="true">
+            <div class="term-bar">
+              <i></i><i></i><i></i>
+              <span class="term-title">bash — pardis</span>
+            </div>
+            <div class="term-body">
+              <p class="term-line"><span class="prompt">$</span> whoami</p>
+              <p class="term-line"><span class="v">pardis</span></p>
+              <p class="term-line"><span class="prompt">$</span> cat profile.yml</p>
+              <p class="term-line"><span class="k">role:</span> <span class="v">computer-engineering student</span></p>
+              <p class="term-line"><span class="k">university:</span> <span class="v">azad khorasgan</span></p>
+              <p class="term-line"><span class="k">stack:</span> <span class="v">[python, c#, pandas, scikit-learn]</span></p>
+              <p class="term-line"><span class="k">learning:</span> <span class="v">ml · deep learning · git</span></p>
+              <p class="term-line"><span class="k">goal:</span> <span class="v">medical computer vision</span></p>
+              <p class="term-line"><span class="k">location:</span> <span class="v">esfahan, iran</span></p>
+              <p class="term-line"><span class="prompt">$</span> <span class="cursor"></span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker" data-en="Focus">تمرکز کاری</span>
+              <h2 data-en="What I do">چه کاری انجام می‌دهم</h2>
+            </div>
+            <p data-en="Three things I keep practising: clean Python, data analysis, and building real software.">
+              محورهای اصلی کار من: نوشتن پایتونِ تمیز، تحلیل داده و ساختن نرم‌افزار واقعی.
+            </p>
+          </div>
+
+          <div class="features">
+            <article class="feature">
+              <span class="num">۰۱</span>
+              <h3 data-en="Python &amp; data analysis">پایتون و تحلیل داده</h3>
+              <p
+                data-en="NumPy, Pandas, Matplotlib and Seaborn for exploratory analysis, data cleaning and readable reports."
+              >
+                کار با NumPy، Pandas و Matplotlib/Seaborn برای تحلیل اکتشافی، پاک‌سازی داده و ساخت
+                گزارش‌های خوانا.
+              </p>
+            </article>
+            <article class="feature">
+              <span class="num">۰۲</span>
+              <h3 data-en="Machine learning">یادگیری ماشین</h3>
+              <p
+                data-en="Feature engineering, scaling, regression and parameter tuning with GridSearchCV, plus cross-validation and RMSE, MSE and R² metrics."
+              >
+                مهندسی ویژگی، مقیاس‌بندی، رگرسیون و تنظیم پارامتر با GridSearchCV؛ همراه با
+                اعتبارسنجی متقابل و معیارهای RMSE، MSE و R².
+              </p>
+            </article>
+            <article class="feature">
+              <span class="num">۰۳</span>
+              <h3 data-en="C# &amp; desktop software">C# و نرم‌افزار دسکتاپ</h3>
+              <p
+                data-en="Windows Forms applications on .NET, from CRUD and data management to graphical interfaces and event handling."
+              >
+                ساخت اپلیکیشن‌های Windows Forms با .NET؛ از CRUD و مدیریت داده تا رابط گرافیکی و
+                مدیریت رویداد.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tint">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker" data-en="Selected work">نمونه‌کار</span>
+              <h2 data-en="Featured projects">پروژه‌های شاخص</h2>
+            </div>
+            <a class="btn btn-ghost btn-sm" href="projects.html" data-en="All projects"
+              >همه‌ی پروژه‌ها</a
+            >
+          </div>
+
+          <div class="grid-3">
+            <a class="card card--link" href="projects.html">
+              <div class="thumb thumb--ml">
+                <span class="thumb-label">regression · r² 0.9615</span>
+              </div>
+              <div class="tags">
+                <span class="badge" data-en="Featured">شاخص</span>
+                <span class="tag" data-en="Machine learning">یادگیری ماشین</span>
+              </div>
+              <h3 data-en="Car price prediction">پیش‌بینی قیمت خودرو</h3>
+              <p
+                data-en="Linear, Ridge and polynomial regression compared, with feature engineering, GridSearchCV and 5- and 10-fold cross-validation."
+              >
+                مقایسه‌ی رگرسیون خطی، Ridge و چندجمله‌ای با مهندسی ویژگی، GridSearchCV و
+                اعتبارسنجی ۵ و ۱۰ تایی.
+              </p>
+              <div class="card-meta">
+                <span data-en="Result: <strong>R² = 0.9615</strong>"
+                  >نتیجه: <strong>R² = 0.9615</strong></span
+                >
+                <span data-en="Tool: <strong>scikit-learn</strong>"
+                  >ابزار: <strong>scikit-learn</strong></span
+                >
+              </div>
+            </a>
+
+            <a class="card card--link" href="projects.html">
+              <div class="thumb thumb--csharp"><span class="thumb-label">c# · winforms</span></div>
+              <div class="tags">
+                <span class="tag">C#</span>
+                <span class="tag" data-en="University project">پروژه‌ی دانشگاهی</span>
+              </div>
+              <h3 data-en="Personal library manager">مدیریت کتابخانه شخصی</h3>
+              <p
+                data-en="Desktop app with user login, MD5 hashing, book CRUD, advanced search and statistics; CSV storage."
+              >
+                اپلیکیشن دسکتاپ با ورود کاربر، MD5، CRUD کتاب‌ها، جست‌وجوی پیشرفته و آمار؛
+                ذخیره‌سازی CSV.
+              </p>
+              <div class="card-meta">
+                <span data-en="Tech: <strong>.NET 8 · Windows Forms</strong>"
+                  >فناوری: <strong>.NET 8 · Windows Forms</strong></span
+                >
+              </div>
+            </a>
+
+            <a class="card card--link" href="projects.html">
+              <div class="thumb thumb--cli"><span class="thumb-label">python · cli</span></div>
+              <div class="tags">
+                <span class="tag" data-en="Python">پایتون</span>
+                <span class="tag">CLI</span>
+              </div>
+              <h3 data-en="Personal expense manager">مدیریت هزینه‌های شخصی</h3>
+              <p
+                data-en="Command-line app to log expenses with categories, per-category totals and CSV storage behind an interactive menu."
+              >
+                اپلیکیشن خط فرمان برای ثبت هزینه‌ها با دسته‌بندی، جمع هر دسته و ذخیره‌سازی CSV با
+                منوی تعاملی.
+              </p>
+              <div class="card-meta">
+                <span data-en="Tool: <strong>Python · Pandas</strong>"
+                  >ابزار: <strong>Python · Pandas</strong></span
+                >
+                <span data-en="Type: <strong>Terminal</strong>"
+                  >نوع: <strong>Terminal</strong></span
+                >
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker" data-en="Learning path">مسیر یادگیری</span>
+              <h2 data-en="What I am learning these days">چیزهایی که این روزها یاد می‌گیرم</h2>
+            </div>
+            <a class="btn btn-ghost btn-sm" href="courses.html" data-en="Full list">فهرست کامل</a>
+          </div>
+
+          <div class="grid-2">
+            <a class="card card--link" href="courses/python-and-cli.html">
+              <div class="tags">
+                <span class="badge" data-en="In progress">در حال یادگیری</span>
+                <span class="tag" data-en="8 steps">۸ گام</span>
+              </div>
+              <h3 data-en="Python &amp; building CLI apps">پایتون و ساخت اپلیکیشن CLI</h3>
+              <p
+                data-en="From language basics to a complete command-line tool with arguments, tests and packaging."
+              >
+                از مبانی زبان تا ساخت یک ابزار خط فرمان کامل با آرگومان، تست و بسته‌بندی.
+              </p>
+              <div class="card-meta">
+                <span data-en="Prerequisite: <strong>basic computer literacy</strong>"
+                  >پیش‌نیاز: <strong>آشنایی مقدماتی با کامپیوتر</strong></span
+                >
+              </div>
+            </a>
+
+            <a class="card card--link" href="courses/machine-learning.html">
+              <div class="tags">
+                <span class="badge" data-en="In progress">در حال یادگیری</span>
+                <span class="tag" data-en="10 steps">۱۰ گام</span>
+              </div>
+              <h3 data-en="Getting started with machine learning">شروع یادگیری ماشین</h3>
+              <p
+                data-en="Data, features, models and evaluation — the path I follow to understand why a model works."
+              >
+                داده، ویژگی، مدل و ارزیابی؛ همان مسیری که با آن یادگیری ماشین را قدم‌به‌قدم پیش
+                می‌برم.
+              </p>
+              <div class="card-meta">
+                <span data-en="Prerequisite: <strong>Python + basic statistics</strong>"
+                  >پیش‌نیاز: <strong>پایتون + آمار مقدماتی</strong></span
+                >
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cta-band">
+            <div>
+              <h2 data-en="Any questions about Python or CLI?">درباره پایتون یا CLI سؤالی داری؟</h2>
+              <p
+                data-en="If you are working on a Python project, or want a pointer on getting started with Git and GitHub, write to me — I am happy to think it through together."
+              >
+                اگر روی پروژه‌ای با پایتون کار می‌کنی یا برای شروع Git/GitHub راهنمایی می‌خواهی،
+                بنویس؛ خوشحال می‌شوم همفکری کنیم.
+              </p>
+            </div>
+            <a class="btn btn-primary" href="contact.html" data-en="Start a conversation"
+              >شروع گفتگو</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-brand">Pardis Aghamohammadrafi</p>
+          <p class="muted small">
+            دانشجوی مهندسی کامپیوتر در اصفهان. این سایت محل پروژه‌ها و مسیر یادگیری من است.
+          </p>
+        </div>
+        <div>
+          <p class="footer-title">صفحه‌ها</p>
+          <ul class="footer-links">
+            <li><a href="about.html">درباره من</a></li>
+            <li><a href="projects.html">پروژه‌ها</a></li>
+            <li><a href="courses.html">یادگیری</a></li>
+            <li><a href="cv.html">رزومه</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">ارتباط</p>
+          <ul class="footer-links">
+            <li><a href="mailto:aghamohammadrafipardis@gmail.com">ایمیل</a></li>
+            <li>
+              <a href="https://github.com/aghamohammadrafipardis-tech" target="_blank" rel="noopener"
+                >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/pardis-aghamohammadrafi"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              >
+            </li>
+            <li><a href="contact.html">تماس</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-note">
+        <span>© <span data-year>۱۴۰۵</span> Pardis Aghamohammadrafi — همه‌ی حقوق محفوظ است.</span>
+        <span>ساخته‌شده با پایتون، کنجکاوی و کمی نئون.</span>
+      </div>
+    </footer>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
