@@ -16,10 +16,10 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 5369 >>
+<< /Length 5241 >>
 stream
 0.10 0.07 0.15 rg BT /F2 21 Tf 1 0 0 1 56 785.89 Tm (PARDIS AGHAMOHAMMADRAFI) Tj ET
-0.36 0.33 0.43 rg BT /F1 10.5 Tf 1 0 0 1 56 760.89 Tm (Computer Engineering Student  |  Python, Data Analysis, Machine Learning) Tj ET
+0.36 0.33 0.43 rg BT /F1 10.5 Tf 1 0 0 1 56 760.89 Tm (BSc Computer Engineering Student  |  Python, Data Analysis, Machine Learning) Tj ET
 0.36 0.33 0.43 rg BT /F1 9.5 Tf 1 0 0 1 56 742.89 Tm (Isfahan, Iran  |  aghamohammadrafipardis@gmail.com) Tj ET
 0.36 0.33 0.43 rg BT /F1 9.5 Tf 1 0 0 1 56 730.39 Tm (github.com/aghamohammadrafipardis-tech  |  linkedin.com/in/pardis-aghamohammadrafi) Tj ET
 0.36 0.33 0.43 rg BT /F1 9.5 Tf 1 0 0 1 56 717.89 Tm (kaggle.com/pardisrafi  |  quera.org/profile/br8bwt) Tj ET
@@ -42,7 +42,6 @@ stream
 0.10 0.07 0.15 rg BT /F1 10 Tf 1 0 0 1 56 469.99 Tm (GridSearchCV, 5- and 10-fold cross-validation, RMSE, MSE, R2.) Tj ET
 0.10 0.07 0.15 rg BT /F1 10 Tf 1 0 0 1 56 456.39 Tm (Tools: Git, GitHub, Visual Studio, .NET, VS Code.) Tj ET
 0.10 0.07 0.15 rg BT /F1 10 Tf 1 0 0 1 56 442.79 Tm (Other: OOP, Windows Forms GUI, CRUD systems, CLI applications, CSV data, ICDL.) Tj ET
-0.10 0.07 0.15 rg BT /F1 10 Tf 1 0 0 1 56 429.19 Tm (Languages: Persian \(native\), English \(B1 - intermediate, improving\).) Tj ET
 0.66 0.10 0.52 rg BT /F2 11 Tf 1 0 0 1 56 405.59 Tm (PROJECTS) Tj ET
 0.66 0.10 0.52 rg 56 394.59 483.28 1.1 re f
 0.10 0.07 0.15 rg BT /F2 10.5 Tf 1 0 0 1 56 382.59 Tm (Used car price prediction) Tj ET
@@ -74,7 +73,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 2639 >>
+<< /Length 634 >>
 stream
 0.66 0.10 0.52 rg BT /F2 11 Tf 1 0 0 1 56 785.89 Tm (CERTIFICATES) Tj ET
 0.66 0.10 0.52 rg 56 774.89 483.28 1.1 re f
@@ -82,29 +81,7 @@ stream
 0.10 0.07 0.15 rg BT /F1 9.6 Tf 1 0 0 1 56 749.89 Tm (Pandas - Kaggle  |  Sep 2026) Tj ET
 0.10 0.07 0.15 rg BT /F1 9.6 Tf 1 0 0 1 56 736.89 Tm (Git, GitHub and GitLab - Faradars  |  Sep 2026) Tj ET
 0.10 0.07 0.15 rg BT /F1 9.6 Tf 1 0 0 1 56 723.89 Tm (Intro to Machine Learning - Kaggle  |  Nov 2026) Tj ET
-0.66 0.10 0.52 rg BT /F2 11 Tf 1 0 0 1 56 700.89 Tm (LEARNING ROADMAP) Tj ET
-0.66 0.10 0.52 rg 56 689.89 483.28 1.1 re f
-0.10 0.07 0.15 rg BT /F2 9.8 Tf 1 0 0 1 56 677.89 Tm (Phase 1 - Python Programming) Tj ET
-0.36 0.33 0.43 rg BT /F1 9.4 Tf 1 0 0 1 56 665.29 Tm (language basics and problem solving) Tj ET
-0.10 0.07 0.15 rg BT /F2 9.8 Tf 1 0 0 1 56 651.69 Tm (Phase 2 - Scientific Python) Tj ET
-0.36 0.33 0.43 rg BT /F1 9.4 Tf 1 0 0 1 56 639.09 Tm (NumPy, Pandas, Matplotlib and SciPy) Tj ET
-0.10 0.07 0.15 rg BT /F2 9.8 Tf 1 0 0 1 56 625.49 Tm (Phase 3 - Mathematics for AI) Tj ET
-0.36 0.33 0.43 rg BT /F1 9.4 Tf 1 0 0 1 56 612.89 Tm (linear algebra, statistics, probability and calculus) Tj ET
-0.10 0.07 0.15 rg BT /F2 9.8 Tf 1 0 0 1 56 599.29 Tm (Phase 4 - Image Processing) Tj ET
-0.36 0.33 0.43 rg BT /F1 9.4 Tf 1 0 0 1 56 586.69 Tm (fundamentals of digital image processing) Tj ET
-0.10 0.07 0.15 rg BT /F2 9.8 Tf 1 0 0 1 56 573.09 Tm (Phase 5 - Computer Vision) Tj ET
-0.36 0.33 0.43 rg BT /F1 9.4 Tf 1 0 0 1 56 560.49 Tm (OpenCV and image analysis) Tj ET
-0.10 0.07 0.15 rg BT /F2 9.8 Tf 1 0 0 1 56 546.89 Tm (Phase 6 - Machine Learning) Tj ET
-0.36 0.33 0.43 rg BT /F1 9.4 Tf 1 0 0 1 56 534.29 Tm (machine learning and classical algorithms) Tj ET
-0.10 0.07 0.15 rg BT /F2 9.8 Tf 1 0 0 1 56 520.69 Tm (Phase 7 - Deep Learning) Tj ET
-0.36 0.33 0.43 rg BT /F1 9.4 Tf 1 0 0 1 56 508.09 Tm (neural networks and PyTorch) Tj ET
-0.10 0.07 0.15 rg BT /F2 9.8 Tf 1 0 0 1 56 494.49 Tm (Phase 8 - Medical Imaging) Tj ET
-0.36 0.33 0.43 rg BT /F1 9.4 Tf 1 0 0 1 56 481.89 Tm (medical images and specialised formats) Tj ET
-0.10 0.07 0.15 rg BT /F2 9.8 Tf 1 0 0 1 56 468.29 Tm (Phase 9 - Medical Deep Learning) Tj ET
-0.36 0.33 0.43 rg BT /F1 9.4 Tf 1 0 0 1 56 455.69 Tm (MONAI, U-Net and specialised medical models) Tj ET
-0.10 0.07 0.15 rg BT /F2 9.8 Tf 1 0 0 1 56 442.09 Tm (Phase 10 - Research and Engineering) Tj ET
-0.36 0.33 0.43 rg BT /F1 9.4 Tf 1 0 0 1 56 429.49 Tm (real projects, papers and portfolio) Tj ET
-0.36 0.33 0.43 rg BT /F1 8.5 Tf 1 0 0 1 56 409.89 Tm (Updated December 2026  |  aghamohammadrafipardis@gmail.com) Tj ET
+0.36 0.33 0.43 rg BT /F1 8.5 Tf 1 0 0 1 56 700.89 Tm (Updated December 2026  |  aghamohammadrafipardis@gmail.com) Tj ET
 endstream
 endobj
 xref
@@ -116,10 +93,10 @@ xref
 0000000224 00000 n 
 0000000326 00000 n 
 0000000468 00000 n 
-0000005889 00000 n 
-0000006031 00000 n 
+0000005760 00000 n 
+0000005902 00000 n 
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-8722
+6586
 %%EOF

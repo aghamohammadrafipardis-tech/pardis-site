@@ -16,7 +16,6 @@ Persian and right-to-left.
 | `courses.html` | Learning paths list |
 | `courses/python-and-cli.html` | Python & CLI applications — 8 steps |
 | `courses/machine-learning.html` | Getting started with machine learning — 10 steps |
-| `roadmap.html` | Learning roadmap — ten phases, from Python to medical deep learning |
 | `cv.html` | Résumé page, with the `cv.pdf` download |
 | `cv.pdf` | Résumé PDF (English) |
 | `contact.html` | Contact details |
