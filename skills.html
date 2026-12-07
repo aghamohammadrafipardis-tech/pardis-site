@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <script>
+      try {
+        const root = document.documentElement;
+        const theme = localStorage.getItem("pardis-theme");
+        const lang = localStorage.getItem("pardis-lang") === "en" ? "en" : "fa";
+        root.dataset.theme = theme === "light" ? "light" : "dark";
+        root.dataset.lang = lang;
+        root.lang = lang;
+        root.dir = lang === "en" ? "ltr" : "rtl";
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
+    <title>مهارت‌ها و گواهینامه‌ها — Pardis Aghamohammadrafi</title>
+    <meta
+      name="description"
+      content="مهارت‌ها و گواهینامه‌های پردیس آقامحمدرفیع: پایتون، داده و یادگیری ماشین، ابزارها و گواهینامه‌های Kaggle و فرادرس با لینک تأیید."
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="مهارت‌ها و گواهینامه‌ها — Pardis Aghamohammadrafi" />
+    <meta
+      property="og:description"
+      content="مهارت‌ها، ابزارها، علاقه‌ی پژوهشی و گواهینامه‌ها با لینک تأیید."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">پ</span>
+          <span class="brand-text">
+            <strong>Pardis Aghamohammadrafi</strong>
+            <span>مهندسی کامپیوتر · پایتون</span>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          منو
+        </button>
+
+        <nav class="nav-panel" id="site-nav" aria-label="ناوبری اصلی">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">خانه</a></li>
+            <li><a class="nav-link" href="about.html">درباره من</a></li>
+            <li><a class="nav-link" href="projects.html" data-en="Projects">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="skills.html" aria-current="page">مهارت‌ها</a></li>
+            <li><a class="nav-link" href="courses.html">یادگیری</a></li>
+            <li><a class="nav-link" href="cv.html" data-en="Résumé">رزومه</a></li>
+          </ul>
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-pressed="false"
+            aria-label="تغییر پوسته‌ی روشن و تیره"
+          >
+            <span class="icon" aria-hidden="true"></span>
+            <span data-theme-label>پوسته‌ی روشن</span>
+          </button>
+          <a class="btn btn-primary btn-sm header-cta" href="contact.html" data-en="Contact">تماس</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="page-head">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="مسیر صفحه">
+            <a href="index.html">خانه</a>
+            <span data-en="Skills &amp; certificates">مهارت‌ها و گواهینامه‌ها</span>
+          </nav>
+          <h1 data-en="Skills &amp; certificates">مهارت‌ها و گواهینامه‌ها</h1>
+          <p
+            class="lead"
+            data-en="Everything I have actually used in a project or a course, plus every certificate with a verification link. Focus areas are Python, data and machine learning, and the next step is medical computer vision."
+          >
+            هر چیزی که واقعاً در یک پروژه یا دوره استفاده کرده‌ام، همراه با همه‌ی گواهینامه‌ها و لینک
+            تأیید هرکدام. تمرکز اصلی‌ام پایتون، داده و یادگیری ماشین است و گام بعدی، بینایی ماشین
+            پزشکی.
+          </p>
+        </div>
+      </div>
+
+      <section class="section section--tint">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker" data-en="Tools">ابزارها</span>
+              <h2 data-en="Skills and tools">مهارت‌ها و ابزارها</h2>
+            </div>
+            <p data-en="Everything listed here has actually been used in a project or a course.">
+              هرچه اینجا آمده، در پروژه‌ها یا دوره‌ها واقعاً استفاده شده است.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <div class="skill-group">
+                <h3 data-en="Programming languages">زبان‌های برنامه‌نویسی</h3>
+                <div class="chips">
+                  <span class="chip latin">Python</span>
+                  <span class="chip latin">C#</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h3 data-en="Data &amp; machine learning">داده و یادگیری ماشین</h3>
+                <div class="chips">
+                  <span class="chip latin">NumPy</span>
+                  <span class="chip latin">Pandas</span>
+                  <span class="chip latin">Matplotlib</span>
+                  <span class="chip latin">Seaborn</span>
+                  <span class="chip latin">scikit-learn</span>
+                  <span class="chip latin">Jupyter Notebook</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h3 data-en="Machine learning concepts">مفاهیم یادگیری ماشین</h3>
+                <div class="chips">
+                  <span class="chip"
+                     data-en="Exploratory data analysis (EDA)">تحلیل اکتشافی داده (EDA)</span
+                  >
+                  <span class="chip" data-en="Data cleaning">پاک‌سازی داده</span>
+                  <span class="chip" data-en="Feature engineering">مهندسی ویژگی</span>
+                  <span class="chip latin">One-Hot Encoding</span>
+                  <span class="chip latin">MinMaxScaler</span>
+                  <span class="chip latin">StandardScaler</span>
+                  <span class="chip" data-en="Linear regression">رگرسیون خطی</span>
+                  <span class="chip" data-en="Ridge regression">رگرسیون Ridge</span>
+                  <span class="chip" data-en="Polynomial regression">رگرسیون چندجمله‌ای</span>
+                  <span class="chip latin">GridSearchCV</span>
+                  <span class="chip"
+                     data-en="5- and 10-fold cross-validation">اعتبارسنجی متقابل ۵ و ۱۰ تایی</span
+                  >
+                  <span class="chip latin">RMSE · MSE · R²</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="skill-group">
+                <h3 data-en="Tools &amp; technologies">ابزارها و فناوری‌ها</h3>
+                <div class="chips">
+                  <span class="chip latin">Git</span>
+                  <span class="chip latin">GitHub</span>
+                  <span class="chip latin">Visual Studio</span>
+                  <span class="chip latin">.NET</span>
+                  <span class="chip latin">VS Code</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h3 data-en="Other skills">سایر مهارت‌ها</h3>
+                <div class="chips">
+                  <span class="chip latin">OOP</span>
+                  <span class="chip"
+                     data-en="GUI design (Windows Forms)">طراحی رابط گرافیکی (Windows Forms)</span
+                  >
+                  <span class="chip" data-en="CRUD systems">سیستم‌های CRUD</span>
+                  <span class="chip" data-en="CLI applications">اپلیکیشن‌های CLI</span>
+                  <span class="chip" data-en="Working with CSV data">کار با داده‌ی CSV</span>
+                  <span class="chip latin">ICDL</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h3 data-en="Research interests">علاقه‌ی پژوهشی</h3>
+                <div class="chips">
+                  <span class="chip" data-en="Medical image analysis">تحلیل تصاویر پزشکی</span>
+                  <span class="chip"
+                     data-en="Segmentation &amp; classification">سگمنتیشن و طبقه‌بندی</span
+                  >
+                  <span class="chip"
+                     data-en="Deep learning for healthcare">یادگیری عمیق برای سلامت</span
+                  >
+                  <span class="chip" data-en="Data-driven diagnosis">تشخیص داده‌محور</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker" data-en="Credentials">مدرک‌ها</span>
+              <h2 data-en="Certificates">گواهینامه‌ها</h2>
+            </div>
+            <p data-en="Every link opens the certificate verification page.">
+              همه‌ی لینک‌ها به صفحه‌ی تأیید گواهینامه می‌روند.
+            </p>
+          </div>
+
+          <div class="link-list">
+            <a
+              class="link-row"
+              href="https://www.kaggle.com/learn/certification/pardisrafi/python"
+              target="_blank"
+              rel="noopener"
+            >
+              <span>Python — Kaggle</span>
+              <span>Aug 2026</span>
+            </a>
+            <a
+              class="link-row"
+              href="https://www.kaggle.com/learn/certification/pardisrafi/pandas"
+              target="_blank"
+              rel="noopener"
+            >
+              <span>Pandas — Kaggle</span>
+              <span>Sep 2026</span>
+            </a>
+            <a class="link-row" href="https://faradars.org/verify/25E6AEF2" target="_blank" rel="noopener">
+              <span
+                 data-en="Git, GitHub and GitLab — Faradars">Git, GitHub and GitLab — فرادرس</span
+              >
+              <span>Sep 2026</span>
+            </a>
+            <a
+              class="link-row"
+              href="https://www.kaggle.com/learn/certification/pardisrafi/intro-to-machine-learning"
+              target="_blank"
+              rel="noopener"
+            >
+              <span>Intro to Machine Learning — Kaggle</span>
+              <span>Nov 2026</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cta-band">
+            <div>
+              <h2 data-en="Want the short version?">خلاصه‌ی یک‌صفحه‌ای می‌خواهی؟</h2>
+              <p data-en="The résumé puts education, projects, skills and certificates on one page — and there is an English PDF to download.">
+                رزومه، تحصیلات، پروژه‌ها، مهارت‌ها و گواهینامه‌ها را یک‌جا دارد؛ نسخه‌ی PDF انگلیسی هم
+                برای دانلود آماده است.
+              </p>
+            </div>
+            <a class="btn btn-primary" href="cv.html" data-en="Open the résumé">دیدن رزومه</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-brand">Pardis Aghamohammadrafi</p>
+          <p class="muted small">
+            دانشجوی کارشناسی مهندسی کامپیوتر در اصفهان. این سایت محل پروژه‌ها و مسیر یادگیری من است.
+          </p>
+        </div>
+        <div>
+          <p class="footer-title">صفحه‌ها</p>
+          <ul class="footer-links">
+            <li><a href="about.html" data-en="About me">درباره من</a></li>
+            <li><a href="projects.html" data-en="Projects">پروژه‌ها</a></li>
+            <li><a href="skills.html">مهارت‌ها</a></li>
+            <li><a href="courses.html">یادگیری</a></li>
+            <li><a href="cv.html" data-en="Résumé">رزومه</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">ارتباط</p>
+          <ul class="footer-links">
+            <li><a href="mailto:aghamohammadrafipardis@gmail.com" data-en="Email">ایمیل</a></li>
+            <li>
+              <a href="https://github.com/aghamohammadrafipardis-tech" target="_blank" rel="noopener"
+                >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/pardis-aghamohammadrafi"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              >
+            </li>
+            <li><a href="contact.html" data-en="Contact">تماس</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-note">
+        <span>© <span data-year>۱۴۰۵</span> Pardis Aghamohammadrafi — همه‌ی حقوق محفوظ است.</span>
+        <span>ساخته‌شده با پایتون، کنجکاوی و کمی نئون.</span>
+      </div>
+    </footer>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

@@ -53,6 +53,7 @@ I am a computer engineering undergraduate at Islamic Azad University, Khorasgan 
 | 🏠 **Home** | `index.html` | Hero section with a terminal-style profile card, three focus areas, featured projects, current learning paths, and a call to action |
 | 🙋‍♀️ **About** | `about.html` | Background, education, interests and goals |
 | 🧪 **Projects** | `projects.html` | All projects with descriptions, tech stack and results |
+| 🧰 **Skills & Certificates** | `skills.html` | Skills, tools, research interests and certificates with verification links |
 | 📚 **Learning** | `courses.html` | Index of my learning paths |
 | 🐍 &nbsp;&nbsp;↳ Python & CLI | `courses/python-and-cli.html` | 8-step path: Python basics to a complete command-line tool |
 | 🤖 &nbsp;&nbsp;↳ Machine Learning | `courses/machine-learning.html` | 10-step path: data, features, models and evaluation |
@@ -75,7 +76,7 @@ I am a computer engineering undergraduate at Islamic Azad University, Khorasgan 
 
 ## ✨ Features
 
-- 🌍 **Persian (RTL) interface** with proper right-to-left layout
+- 🌍 **Bilingual interface** — Persian (RTL) and English (LTR), with a FA/EN switch that remembers the choice
 - 🌗 **Light / dark theme toggle**
 - 📱 **Responsive design** for mobile, tablet and desktop
 - ♿ **Accessibility**: skip-to-content link, semantic structure, descriptive link text

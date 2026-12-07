@@ -18,10 +18,15 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../src/style.css" />
-    <script>
+        <script>
       try {
-        document.documentElement.dataset.theme =
-          localStorage.getItem("pardis-theme") === "light" ? "light" : "dark";
+        const root = document.documentElement;
+        const theme = localStorage.getItem("pardis-theme");
+        const lang = localStorage.getItem("pardis-lang") === "en" ? "en" : "fa";
+        root.dataset.theme = theme === "light" ? "light" : "dark";
+        root.dataset.lang = lang;
+        root.lang = lang;
+        root.dir = lang === "en" ? "ltr" : "rtl";
       } catch (error) {
         document.documentElement.dataset.theme = "dark";
       }
@@ -48,10 +53,11 @@
         <nav class="nav-panel" id="site-nav" aria-label="ناوبری اصلی">
           <ul class="nav-list">
             <li><a class="nav-link" href="../index.html">خانه</a></li>
-            <li><a class="nav-link" href="../about.html">درباره من</a></li>
-            <li><a class="nav-link" href="../projects.html">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="../about.html" data-en="About me">درباره من</a></li>
+            <li><a class="nav-link" href="../projects.html" data-en="Projects">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="../skills.html">مهارت‌ها</a></li>
             <li><a class="nav-link" href="../courses.html" aria-current="page">یادگیری</a></li>
-            <li><a class="nav-link" href="../cv.html">رزومه</a></li>
+            <li><a class="nav-link" href="../cv.html" data-en="Résumé">رزومه</a></li>
           </ul>
           <button
             class="theme-toggle"
@@ -64,7 +70,7 @@
             <span data-theme-label>پوسته‌ی روشن</span>
           </button>
 
-          <a class="btn btn-primary btn-sm header-cta" href="../contact.html">تماس</a>
+          <a class="btn btn-primary btn-sm header-cta" href="../contact.html" data-en="Contact">تماس</a>
         </nav>
       </div>
     </header>
@@ -75,12 +81,12 @@
           <nav class="breadcrumb" aria-label="مسیر صفحه">
             <a href="../index.html">خانه</a>
             <a href="../courses.html">یادگیری</a>
-            <span>یادگیری ماشین</span>
+            <span data-en="Machine learning">یادگیری ماشین</span>
           </nav>
-          <h1>شروع یادگیری ماشین</h1>
+          <h1 data-en="Getting started with machine learning">شروع یادگیری ماشین</h1>
           <p
             class="lead"
-          >
+           data-en="My foundational path into machine learning: data first, then the model, and evaluation last. The goal is to understand why a model works — not just to get a good number.">
             مسیر پایه‌ای من برای فهمیدن یادگیری ماشین: اول داده، بعد مدل، و در آخر ارزیابی. هدف این
             است که بفهمم مدل چرا کار می‌کند — نه فقط اینکه عدد خوبی بگیرد.
           </p>
@@ -91,130 +97,130 @@
         <div class="prose">
           <dl class="meta-grid">
             <div class="meta-item">
-              <dt>سطح</dt>
-              <dd>مقدماتی</dd>
+              <dt data-en="Level">سطح</dt>
+              <dd data-en="Beginner">مقدماتی</dd>
             </div>
             <div class="meta-item">
-              <dt>گام‌ها</dt>
-              <dd>۱۰ گام</dd>
+              <dt data-en="Steps">گام‌ها</dt>
+              <dd data-en="10 steps">۱۰ گام</dd>
             </div>
             <div class="meta-item">
-              <dt>پیش‌نیاز</dt>
-              <dd>پایتون + آمار مقدماتی</dd>
+              <dt data-en="Prerequisite">پیش‌نیاز</dt>
+              <dd data-en="Python + basic statistics">پایتون + آمار مقدماتی</dd>
             </div>
             <div class="meta-item">
-              <dt>خروجی</dt>
-              <dd>یک پروژه‌ی طبقه‌بندی کامل</dd>
+              <dt data-en="Output">خروجی</dt>
+              <dd data-en="A complete classification project">یک پروژه‌ی طبقه‌بندی کامل</dd>
             </div>
           </dl>
 
           <section id="about">
-            <h2>قبل از شروع</h2>
+            <h2 data-en="Before you start">قبل از شروع</h2>
             <p
-            >
+             data-en="Machine learning without data and basic maths is just copying code. This path is slower, but it builds a firmer foundation.">
               یادگیری ماشین بدون داده و بدون ریاضیات پایه، فقط کپی‌کردن کد است. این مسیر کندتر است
               ولی پایه‌ی محکم‌تری می‌سازد.
             </p>
             <ul class="checklist">
-              <li>
+              <li data-en="You know Python well enough for functions, lists and dictionaries.">
                 پایتون را در حد توابع، لیست و دیکشنری می‌دانی.
               </li>
-              <li>
+              <li data-en="You have seen mean, variance and basic probability.">
                 میانگین، واریانس و احتمال پایه را دیده‌ای.
               </li>
-              <li>
+              <li data-en="You have worked with <code>pip</code> and a virtual environment.">
                 با <code>pip</code> و محیط مجازی کار کرده‌ای.
               </li>
             </ul>
           </section>
 
           <section id="syllabus">
-            <h2>سرفصل گام‌ها</h2>
+            <h2 data-en="Step-by-step syllabus">سرفصل گام‌ها</h2>
             <div class="table-wrap">
               <table class="syllabus">
                 <thead>
                   <tr>
                     <th>#</th>
-                    <th>موضوع</th>
-                    <th>خروجی گام</th>
+                    <th data-en="Topic">موضوع</th>
+                    <th data-en="Step output">خروجی گام</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td>۰۱</td>
-                    <td>
+                    <td data-en="01">۰۱</td>
+                    <td data-en="<strong>What machine learning is</strong> — how it differs from ordinary programming">
                       <strong>یادگیری ماشین چیست</strong> — تفاوت با برنامه‌نویسی معمولی
                     </td>
-                    <td>
+                    <td data-en="A short note with an example from a real problem">
                       یادداشت کوتاه با مثال از مسئله‌ی واقعی
                     </td>
                   </tr>
                   <tr>
-                    <td>۰۲</td>
-                    <td>
+                    <td data-en="02">۰۲</td>
+                    <td data-en="<strong>Data and features</strong> — data types and feature building">
                       <strong>داده و ویژگی</strong> — انواع داده و ویژگی‌سازی
                     </td>
-                    <td>جدول داده‌ی تمیز و مستند</td>
+                    <td data-en="A clean, documented data table">جدول داده‌ی تمیز و مستند</td>
                   </tr>
                   <tr>
-                    <td>۰۳</td>
-                    <td>
+                    <td data-en="03">۰۳</td>
+                    <td data-en="<strong>Preprocessing</strong> — scaling and missing values">
                       <strong>پیش‌پردازش</strong> — مقیاس‌بندی و مقدار گمشده
                     </td>
-                    <td>
+                    <td data-en="A reusable preprocessing function">
                       تابع پیش‌پردازش قابل استفاده‌ی مجدد
                     </td>
                   </tr>
                   <tr>
-                    <td>۰۴</td>
-                    <td>
+                    <td data-en="04">۰۴</td>
+                    <td data-en="<strong>Splitting data</strong> — train/validation/test">
                       <strong>تقسیم داده</strong> — train/validation/test
                     </td>
-                    <td>خط لوله‌ی بدون نشت داده</td>
+                    <td data-en="A pipeline with no data leakage">خط لوله‌ی بدون نشت داده</td>
                   </tr>
                   <tr>
-                    <td>۰۵</td>
-                    <td>
-                      <strong>رگرسیون خطی</strong> — ساده‌ترین مدل
+                    <td data-en="05">۰۵</td>
+                    <td data-en="<strong>Linear regression</strong> — the simplest model">
+                      <strong data-en="Linear regression">رگرسیون خطی</strong> — ساده‌ترین مدل
                     </td>
-                    <td>پیش‌بینی یک متغیر پیوسته</td>
+                    <td data-en="A prediction for a continuous variable">پیش‌بینی یک متغیر پیوسته</td>
                   </tr>
                   <tr>
-                    <td>۰۶</td>
-                    <td>
+                    <td data-en="06">۰۶</td>
+                    <td data-en="<strong>Classification</strong> — logistic regression and k-NN">
                       <strong>طبقه‌بندی</strong> — رگرسیون لجستیک و k-NN
                     </td>
-                    <td>مدل طبقه‌بندی روی دیتاست عمومی</td>
+                    <td data-en="A classifier on a public dataset">مدل طبقه‌بندی روی دیتاست عمومی</td>
                   </tr>
                   <tr>
-                    <td>۰۷</td>
-                    <td>
+                    <td data-en="07">۰۷</td>
+                    <td data-en="<strong>Evaluation</strong> — accuracy, precision, recall and F1">
                       <strong>ارزیابی</strong> — دقت، precision، recall و F1
                     </td>
-                    <td>گزارش مقایسه‌ای مدل‌ها</td>
+                    <td data-en="A side-by-side model comparison">گزارش مقایسه‌ای مدل‌ها</td>
                   </tr>
                   <tr>
-                    <td>۰۸</td>
-                    <td>
+                    <td data-en="08">۰۸</td>
+                    <td data-en="<strong>Overfitting</strong> — training, validation and tuning">
                       <strong>بیش‌برازش</strong> — آموزش، اعتبارسنجی و تنظیم
                     </td>
-                    <td>
+                    <td data-en="A learning curve and an informed decision">
                       نمودار یادگیری و تصمیم آگاهانه
                     </td>
                   </tr>
                   <tr>
-                    <td>۰۹</td>
-                    <td>
+                    <td data-en="09">۰۹</td>
+                    <td data-en="<strong>Trees and forests</strong> — non-linear models">
                       <strong>درخت و جنگل</strong> — مدل‌های غیرخطی
                     </td>
-                    <td>مقایسه با مدل خطی قبلی</td>
+                    <td data-en="A comparison with the earlier linear model">مقایسه با مدل خطی قبلی</td>
                   </tr>
                   <tr>
-                    <td>۱۰</td>
-                    <td>
+                    <td data-en="10">۱۰</td>
+                    <td data-en="<strong>Final project</strong> — from data to report">
                       <strong>پروژه‌ی پایانی</strong> — از داده تا گزارش
                     </td>
-                    <td>
+                    <td data-en="A complete repository with README and results">
                       مخزن کامل با README و نتایج
                     </td>
                   </tr>
@@ -224,56 +230,56 @@
           </section>
 
           <section id="outcome">
-            <h2>در پایان چه چیزی داری</h2>
+            <h2 data-en="What you end up with">در پایان چه چیزی داری</h2>
             <ul class="dots">
-              <li>
+              <li data-en="A complete pipeline with no leakage, from raw data to predictions.">
                 یک خط لوله‌ی کامل و بدون نشت داده از خام تا پیش‌بینی.
               </li>
-              <li>
+              <li data-en="The ability to read and question the numbers in a model report.">
                 توانایی خواندن و نقد کردن عددهای یک گزارش مدل.
               </li>
-              <li>
+              <li data-en="A classification project on GitHub with short documentation.">
                 یک پروژه‌ی طبقه‌بندی روی GitHub با مستند کوتاه.
               </li>
             </ul>
             <div class="callout">
               <p
-              >
+               data-en="Have not finished the Python path yet? Start with <a href=&quot;python-and-cli.html&quot;><strong>Python and building CLI apps</strong></a> first.">
                 مسیر پایتون را کامل نکرده‌ای؟ اول
-                <a href="python-and-cli.html"><strong>پایتون و ساخت اپلیکیشن CLI</strong></a> را
+                <a href="python-and-cli.html"><strong data-en="Python &amp; building CLI apps">پایتون و ساخت اپلیکیشن CLI</strong></a> را
                 ببین.
               </p>
             </div>
           </section>
 
           <section id="faq" class="faq">
-            <h2>سؤال‌های رایج</h2>
+            <h2 data-en="Frequently asked questions">سؤال‌های رایج</h2>
             <details>
-              <summary>از کدام کتابخانه شروع کنم؟</summary>
+              <summary data-en="Which library should I start with?">از کدام کتابخانه شروع کنم؟</summary>
               <p
-              >
+               data-en="NumPy and pandas for data, then <code>scikit-learn</code> for models. Start the deep learning frameworks later, once the basics are solid.">
                 NumPy و pandas برای داده، سپس <code>scikit-learn</code> برای مدل. چارچوب‌های عمیق
                 را بعداً و وقتی پایه‌ها جا افتاد شروع کن.
               </p>
             </details>
             <details>
-              <summary>به GPU نیاز دارم؟</summary>
-              <p>
+              <summary data-en="Do I need a GPU?">به GPU نیاز دارم؟</summary>
+              <p data-en="Not for this path. Basic models run quickly on a CPU too.">
                 برای این مسیر نه. مدل‌های پایه روی CPU هم سریع اجرا می‌شوند.
               </p>
             </details>
             <details>
-              <summary>کدام دیتاست برای شروع خوب است؟</summary>
+              <summary data-en="Which dataset is good to start with?">کدام دیتاست برای شروع خوب است؟</summary>
               <p
-              >
+               data-en="Small, well-known datasets such as Iris or Titanic are enough to start; what matters is understanding the problem fully.">
                 دیتاست‌های کوچک و شناخته‌شده مثل Iris یا Titanic برای شروع کافی‌اند؛ مهم این است که
                 مسئله را کامل بفهمی.
               </p>
             </details>
             <details>
-              <summary>ریاضیات چقدر لازم است؟</summary>
+              <summary data-en="How much maths do I need?">ریاضیات چقدر لازم است؟</summary>
               <p
-              >
+               data-en="To start, descriptive statistics and a little calculus is enough. The further you go, the more the maths behind the models matters.">
                 برای شروع، آمار توصیفی و کمی مشتق کافی است. هرچه جلوتر بروی، درک ریاضی مدل‌ها
                 ارزشمندتر می‌شود.
               </p>
@@ -283,21 +289,21 @@
 
         <aside class="sidebar">
           <div class="sidebar-card">
-            <h3>فهرست</h3>
+            <h3 data-en="Contents">فهرست</h3>
             <nav class="toc" aria-label="فهرست این صفحه">
-              <a href="#about">قبل از شروع</a>
-              <a href="#syllabus">سرفصل گام‌ها</a>
-              <a href="#outcome">در پایان چه چیزی داری</a>
-              <a href="#faq">سؤال‌های رایج</a>
+              <a href="#about" data-en="Before you start">قبل از شروع</a>
+              <a href="#syllabus" data-en="Step-by-step syllabus">سرفصل گام‌ها</a>
+              <a href="#outcome" data-en="What you end up with">در پایان چه چیزی داری</a>
+              <a href="#faq" data-en="Frequently asked questions">سؤال‌های رایج</a>
             </nav>
           </div>
           <div class="sidebar-card">
-            <h3>مسیرهای دیگر</h3>
-            <p class="muted small">
+            <h3 data-en="Other paths">مسیرهای دیگر</h3>
+            <p class="muted small" data-en="If you have just started with Python, begin here.">
               اگر پایتون را تازه شروع کرده‌ای، از اینجا آغاز کن.
             </p>
             <a class="btn btn-ghost btn-sm" href="python-and-cli.html"
-              >پایتون و اپلیکیشن CLI</a
+               data-en="Python &amp; CLI apps">پایتون و اپلیکیشن CLI</a
             >
           </div>
         </aside>
@@ -315,16 +321,16 @@
         <div>
           <p class="footer-title">صفحه‌ها</p>
           <ul class="footer-links">
-            <li><a href="../about.html">درباره من</a></li>
-            <li><a href="../projects.html">پروژه‌ها</a></li>
+            <li><a href="../about.html" data-en="About me">درباره من</a></li>
+            <li><a href="../projects.html" data-en="Projects">پروژه‌ها</a></li>
             <li><a href="../courses.html">یادگیری</a></li>
-            <li><a href="../cv.html">رزومه</a></li>
+            <li><a href="../cv.html" data-en="Résumé">رزومه</a></li>
           </ul>
         </div>
         <div>
           <p class="footer-title">ارتباط</p>
           <ul class="footer-links">
-            <li><a href="mailto:aghamohammadrafipardis@gmail.com">ایمیل</a></li>
+            <li><a href="mailto:aghamohammadrafipardis@gmail.com" data-en="Email">ایمیل</a></li>
             <li>
               <a href="https://github.com/aghamohammadrafipardis-tech" target="_blank" rel="noopener"
                 >GitHub</a
@@ -339,7 +345,7 @@
                 >LinkedIn</a
               >
             </li>
-            <li><a href="../contact.html">تماس</a></li>
+            <li><a href="../contact.html" data-en="Contact">تماس</a></li>
           </ul>
         </div>
       </div>

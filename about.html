@@ -3,10 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script>
+        <script>
       try {
-        document.documentElement.dataset.theme =
-          localStorage.getItem("pardis-theme") === "light" ? "light" : "dark";
+        const root = document.documentElement;
+        const theme = localStorage.getItem("pardis-theme");
+        const lang = localStorage.getItem("pardis-lang") === "en" ? "en" : "fa";
+        root.dataset.theme = theme === "light" ? "light" : "dark";
+        root.dataset.lang = lang;
+        root.lang = lang;
+        root.dir = lang === "en" ? "ltr" : "rtl";
       } catch (error) {
         document.documentElement.dataset.theme = "dark";
       }
@@ -50,10 +55,11 @@
         <nav class="nav-panel" id="site-nav" aria-label="ناوبری اصلی">
           <ul class="nav-list">
             <li><a class="nav-link" href="index.html">خانه</a></li>
-            <li><a class="nav-link" href="about.html" aria-current="page">درباره من</a></li>
-            <li><a class="nav-link" href="projects.html">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="about.html" aria-current="page" data-en="About me">درباره من</a></li>
+            <li><a class="nav-link" href="projects.html" data-en="Projects">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="skills.html">مهارت‌ها</a></li>
             <li><a class="nav-link" href="courses.html">یادگیری</a></li>
-            <li><a class="nav-link" href="cv.html">رزومه</a></li>
+            <li><a class="nav-link" href="cv.html" data-en="Résumé">رزومه</a></li>
           </ul>
           <button
             class="theme-toggle"
@@ -65,7 +71,7 @@
             <span class="icon" aria-hidden="true"></span>
             <span data-theme-label>پوسته‌ی روشن</span>
           </button>
-          <a class="btn btn-primary btn-sm header-cta" href="contact.html">تماس</a>
+          <a class="btn btn-primary btn-sm header-cta" href="contact.html" data-en="Contact">تماس</a>
         </nav>
       </div>
     </header>
@@ -75,12 +81,10 @@
         <div class="container">
           <nav class="breadcrumb" aria-label="مسیر صفحه">
             <a href="index.html">خانه</a>
-            <span>درباره من</span>
+            <span data-en="About me">درباره من</span>
           </nav>
-          <h1>درباره من</h1>
-          <p
-            class="lead"
-          >
+          <h1 data-en="About me">درباره من</h1>
+          <p class="lead" data-en="I am Pardis Aghamohammadrafi, a BSc computer engineering student at Azad University, Khorasgan campus in Isfahan. I work with Python and the data science stack, and I move through machine learning step by step.">
             پردیس آقامحمدرفیع هستم؛ دانشجوی کارشناسی مهندسی کامپیوتر دانشگاه آزاد اسلامی واحد خوراسگان
             اصفهان. با پایتون و کتابخانه‌های علم داده کار می‌کنم و یادگیری ماشین را قدم‌به‌قدم پیش
             می‌برم.
@@ -92,32 +96,32 @@
         <div class="container">
           <div class="grid-2" style="gap: 40px">
             <div>
-              <h2>👨‍💻 درباره من</h2>
+              <h2 data-en="👨‍💻 About me">👨‍💻 درباره من</h2>
               <p
-              >
+               data-en="🎓 BSc computer engineering student at Azad University, Khorasgan campus in Isfahan (2025–2029).">
                 🎓 دانشجوی کارشناسی مهندسی کامپیوتر در دانشگاه آزاد اسلامی خوراسگان اصفهان (۱۴۰۴ تا ۱۴۰۸).
               </p>
               <p
-              >
+               data-en="🛠️ I work with Python and <span class=&quot;latin&quot;>NumPy</span>, <span class=&quot;latin&quot;>Pandas</span>, <span class=&quot;latin&quot;>Matplotlib</span>, <span class=&quot;latin&quot;>Seaborn</span> and <span class=&quot;latin&quot;>scikit-learn</span> — from exploratory data analysis and cleaning to building and evaluating models.">
                 🛠️ با پایتون و کتابخانه‌های <span class="latin">NumPy</span>،
                 <span class="latin">Pandas</span>، <span class="latin">Matplotlib</span>،
                 <span class="latin">Seaborn</span> و <span class="latin">scikit-learn</span> کار
                 می‌کنم؛ از تحلیل اکتشافی داده و پاک‌سازی تا ساخت و ارزیابی مدل.
               </p>
               <p
-              >
+               data-en="🌱 My goal is to connect what I learn in theory at university with real problems through code. I follow machine learning through courses and books, and the next step is deep learning and image analysis projects.">
                 🌱 هدفم پیوند دادن دانش تئوری دانشگاه با مسائل واقعی از طریق کدنویسی است. یادگیری
                 ماشین را با دوره و کتاب پیش می‌برم و گام بعدی‌ام یادگیری عمیق و پروژه‌های تحلیل
                 تصویر است.
               </p>
               <p
-              >
+               data-en="💬 Ask me about Python and CLI applications — those are the areas where I have practised the most.">
                 💬 درباره‌ی پایتون و اپلیکیشن‌های CLI بپرس؛ همین‌ها حوزه‌هایی هستند که بیشترین تمرین
                 را در آن‌ها دارم.
               </p>
               <div class="callout">
                 <p
-                >
+                 data-en="🎯 Long-term goal: a researcher and engineer in <strong>medical computer vision</strong>, then a master's and higher degrees in artificial intelligence.">
                   🎯 هدف بلندمدت: پژوهشگر و مهندس <strong>بینایی ماشین پزشکی</strong>، و سپس
                   کارشناسی ارشد و مقاطع بالاتر در حوزه‌ی هوش مصنوعی.
                 </p>
@@ -125,41 +129,41 @@
             </div>
 
             <div>
-              <h2>مسیر</h2>
+              <h2 data-en="Path">مسیر</h2>
               <div class="timeline">
                 <div class="timeline-item">
-                  <span class="timeline-when">۱۴۰۴ — ۱۴۰۸ · ۲۰۲۵–۲۰۲۹</span>
-                  <h3>کارشناسی مهندسی کامپیوتر</h3>
-                  <p>
+                  <span class="timeline-when" data-en="2025 — 2029">۱۴۰۴ — ۱۴۰۸ · ۲۰۲۵–۲۰۲۹</span>
+                  <h3 data-en="BSc in Computer Engineering">کارشناسی مهندسی کامپیوتر</h3>
+                  <p data-en="Azad University, Khorasgan campus — Isfahan, Iran.">
                     دانشگاه آزاد اسلامی، واحد خوراسگان — اصفهان، ایران.
                   </p>
                 </div>
                 <div class="timeline-item">
-                  <span class="timeline-when">اوت ۲۰۲۶</span>
-                  <h3>گواهینامه‌ی Python — Kaggle</h3>
-                  <p>
+                  <span class="timeline-when" data-en="Aug 2026">اوت ۲۰۲۶</span>
+                  <h3 data-en="Python certificate — Kaggle">گواهینامه‌ی Python — Kaggle</h3>
+                  <p data-en="Kaggle's Python course and its hands-on exercises.">
                     دوره‌ی پایتون کگل و تمرین‌های عملی آن.
                   </p>
                 </div>
                 <div class="timeline-item">
-                  <span class="timeline-when">سپتامبر ۲۰۲۶</span>
-                  <h3>Pandas و Git/GitHub/GitLab</h3>
-                  <p>
+                  <span class="timeline-when" data-en="Sep 2026">سپتامبر ۲۰۲۶</span>
+                  <h3 data-en="Pandas and Git/GitHub/GitLab">Pandas و Git/GitHub/GitLab</h3>
+                  <p data-en="The Pandas certificate from Kaggle and the Git course from Faradars.">
                     گواهینامه‌ی Pandas از Kaggle و دوره‌ی Git از فرادرس.
                   </p>
                 </div>
                 <div class="timeline-item">
-                  <span class="timeline-when">نوامبر ۲۰۲۶</span>
+                  <span class="timeline-when" data-en="Nov 2026">نوامبر ۲۰۲۶</span>
                   <h3>Intro to Machine Learning</h3>
-                  <p>
+                  <p data-en="Kaggle's Introduction to Machine Learning certificate.">
                     گواهینامه‌ی مقدمه‌ی یادگیری ماشین از Kaggle.
                   </p>
                 </div>
                 <div class="timeline-item">
-                  <span class="timeline-when">امروز</span>
-                  <h3>گام بعدی: یادگیری عمیق</h3>
+                  <span class="timeline-when" data-en="Today">امروز</span>
+                  <h3 data-en="Next step: deep learning">گام بعدی: یادگیری عمیق</h3>
                   <p
-                  >
+                   data-en="And after that, my first medical image analysis project on a public dataset.">
                     و بعد از آن، اولین پروژه‌ی تحلیل تصویر پزشکی روی دیتاست عمومی.
                   </p>
                 </div>
@@ -171,146 +175,16 @@
 
       <section class="section section--tint">
         <div class="container">
-          <div class="section-head">
+          <div class="cta-band">
             <div>
-              <span class="section-kicker">ابزارها</span>
-              <h2>مهارت‌ها و ابزارها</h2>
+              <h2 data-en="Skills &amp; certificates">مهارت‌ها و گواهینامه‌ها</h2>
+              <p data-en="Every skill, tool and certificate — with a verification link for each — now lives on its own page.">
+                همه‌ی مهارت‌ها، ابزارها و گواهینامه‌ها، با لینک تأیید هر مدرک، در یک صفحه‌ی جدا آمده‌اند.
+              </p>
             </div>
-            <p>
-              هرچه اینجا آمده، در پروژه‌ها یا دوره‌ها واقعاً استفاده شده است.
-            </p>
-          </div>
-
-          <div class="grid-2">
-            <div>
-              <div class="skill-group">
-                <h3>زبان‌های برنامه‌نویسی</h3>
-                <div class="chips">
-                  <span class="chip latin">Python</span>
-                  <span class="chip latin">C#</span>
-                </div>
-              </div>
-              <div class="skill-group">
-                <h3>داده و یادگیری ماشین</h3>
-                <div class="chips">
-                  <span class="chip latin">NumPy</span>
-                  <span class="chip latin">Pandas</span>
-                  <span class="chip latin">Matplotlib</span>
-                  <span class="chip latin">Seaborn</span>
-                  <span class="chip latin">scikit-learn</span>
-                  <span class="chip latin">Jupyter Notebook</span>
-                </div>
-              </div>
-              <div class="skill-group">
-                <h3>مفاهیم یادگیری ماشین</h3>
-                <div class="chips">
-                  <span class="chip"
-                    >تحلیل اکتشافی داده (EDA)</span
-                  >
-                  <span class="chip">پاک‌سازی داده</span>
-                  <span class="chip">مهندسی ویژگی</span>
-                  <span class="chip latin">One-Hot Encoding</span>
-                  <span class="chip latin">MinMaxScaler</span>
-                  <span class="chip latin">StandardScaler</span>
-                  <span class="chip">رگرسیون خطی</span>
-                  <span class="chip">رگرسیون Ridge</span>
-                  <span class="chip">رگرسیون چندجمله‌ای</span>
-                  <span class="chip latin">GridSearchCV</span>
-                  <span class="chip"
-                    >اعتبارسنجی متقابل ۵ و ۱۰ تایی</span
-                  >
-                  <span class="chip latin">RMSE · MSE · R²</span>
-                </div>
-              </div>
-            </div>
-            <div>
-              <div class="skill-group">
-                <h3>ابزارها و فناوری‌ها</h3>
-                <div class="chips">
-                  <span class="chip latin">Git</span>
-                  <span class="chip latin">GitHub</span>
-                  <span class="chip latin">Visual Studio</span>
-                  <span class="chip latin">.NET</span>
-                  <span class="chip latin">VS Code</span>
-                </div>
-              </div>
-              <div class="skill-group">
-                <h3>سایر مهارت‌ها</h3>
-                <div class="chips">
-                  <span class="chip latin">OOP</span>
-                  <span class="chip"
-                    >طراحی رابط گرافیکی (Windows Forms)</span
-                  >
-                  <span class="chip">سیستم‌های CRUD</span>
-                  <span class="chip">اپلیکیشن‌های CLI</span>
-                  <span class="chip">کار با داده‌ی CSV</span>
-                  <span class="chip latin">ICDL</span>
-                </div>
-              </div>
-              <div class="skill-group">
-                <h3>علاقه‌ی پژوهشی</h3>
-                <div class="chips">
-                  <span class="chip">تحلیل تصاویر پزشکی</span>
-                  <span class="chip"
-                    >سگمنتیشن و طبقه‌بندی</span
-                  >
-                  <span class="chip"
-                    >یادگیری عمیق برای سلامت</span
-                  >
-                  <span class="chip">تشخیص داده‌محور</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <span class="section-kicker">مدرک‌ها</span>
-              <h2>گواهینامه‌ها</h2>
-            </div>
-            <p>
-              همه‌ی لینک‌ها به صفحه‌ی تأیید گواهینامه می‌روند.
-            </p>
-          </div>
-
-          <div class="link-list">
-            <a
-              class="link-row"
-              href="https://www.kaggle.com/learn/certification/pardisrafi/python"
-              target="_blank"
-              rel="noopener"
+            <a class="btn btn-primary" href="skills.html" data-en="Open the skills page"
+              >دیدن مهارت‌ها</a
             >
-              <span>Python — Kaggle</span>
-              <span>Aug 2026</span>
-            </a>
-            <a
-              class="link-row"
-              href="https://www.kaggle.com/learn/certification/pardisrafi/pandas"
-              target="_blank"
-              rel="noopener"
-            >
-              <span>Pandas — Kaggle</span>
-              <span>Sep 2026</span>
-            </a>
-            <a class="link-row" href="https://faradars.org/verify/25E6AEF2" target="_blank" rel="noopener">
-              <span
-                >Git, GitHub and GitLab — فرادرس</span
-              >
-              <span>Sep 2026</span>
-            </a>
-            <a
-              class="link-row"
-              href="https://www.kaggle.com/learn/certification/pardisrafi/intro-to-machine-learning"
-              target="_blank"
-              rel="noopener"
-            >
-              <span>Intro to Machine Learning — Kaggle</span>
-              <span>Nov 2026</span>
-            </a>
           </div>
         </div>
       </section>
@@ -319,34 +193,34 @@
         <div class="container">
           <div class="section-head">
             <div>
-              <span class="section-kicker">روش کار</span>
-              <h2>سه اصلی که رعایت می‌کنم</h2>
+              <span class="section-kicker" data-en="How I work">روش کار</span>
+              <h2 data-en="Three rules I keep">سه اصلی که رعایت می‌کنم</h2>
             </div>
           </div>
           <div class="features">
             <article class="feature">
-              <span class="num">۰۱</span>
-              <h3>یاد گرفتن با ساختن</h3>
+              <span class="num" data-en="01">۰۱</span>
+              <h3 data-en="Learn by building">یاد گرفتن با ساختن</h3>
               <p
-              >
+               data-en="I test every new concept with a small project; something you run sticks better than something you only read.">
                 هر مفهوم تازه را با یک پروژه‌ی کوچک امتحان می‌کنم؛ چیزی که اجرا شود، بیشتر از
                 چیزی که فقط خوانده شود، در ذهن می‌ماند.
               </p>
             </article>
             <article class="feature">
-              <span class="num">۰۲</span>
-              <h3>ارزیابی درست</h3>
+              <span class="num" data-en="02">۰۲</span>
+              <h3 data-en="Evaluate properly">ارزیابی درست</h3>
               <p
-              >
+               data-en="A good number means nothing without cross-validation and a comparison to a simple baseline; I always look at several metrics together.">
                 یک عدد خوب بدون اعتبارسنجی متقابل و بدون مقایسه با مدل ساده، معنی ندارد؛ همیشه چند
                 معیار را با هم می‌بینم.
               </p>
             </article>
             <article class="feature">
-              <span class="num">۰۳</span>
-              <h3>کد قابل بازگشت</h3>
+              <span class="num" data-en="03">۰۳</span>
+              <h3 data-en="Restartable code">کد قابل بازگشت</h3>
               <p
-              >
+               data-en="Every project lives on GitHub with readable commits and a README, so I can pick it up again six months later.">
                 همه‌ی پروژه‌ها در GitHub هستند، با کامیت‌های خوانا و README؛ طوری که شش ماه بعد هم
                 بتوانم ادامه بدهم.
               </p>
@@ -367,16 +241,17 @@
         <div>
           <p class="footer-title">صفحه‌ها</p>
           <ul class="footer-links">
-            <li><a href="about.html">درباره من</a></li>
-            <li><a href="projects.html">پروژه‌ها</a></li>
+            <li><a href="about.html" data-en="About me">درباره من</a></li>
+            <li><a href="projects.html" data-en="Projects">پروژه‌ها</a></li>
+            <li><a href="skills.html">مهارت‌ها</a></li>
             <li><a href="courses.html">یادگیری</a></li>
-            <li><a href="cv.html">رزومه</a></li>
+            <li><a href="cv.html" data-en="Résumé">رزومه</a></li>
           </ul>
         </div>
         <div>
           <p class="footer-title">ارتباط</p>
           <ul class="footer-links">
-            <li><a href="mailto:aghamohammadrafipardis@gmail.com">ایمیل</a></li>
+            <li><a href="mailto:aghamohammadrafipardis@gmail.com" data-en="Email">ایمیل</a></li>
             <li>
               <a href="https://github.com/aghamohammadrafipardis-tech" target="_blank" rel="noopener"
                 >GitHub</a
@@ -390,7 +265,7 @@
                 >LinkedIn</a
               >
             </li>
-            <li><a href="contact.html">تماس</a></li>
+            <li><a href="contact.html" data-en="Contact">تماس</a></li>
           </ul>
         </div>
       </div>

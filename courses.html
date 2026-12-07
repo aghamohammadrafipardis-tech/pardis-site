@@ -18,10 +18,15 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="src/style.css" />
-    <script>
+        <script>
       try {
-        document.documentElement.dataset.theme =
-          localStorage.getItem("pardis-theme") === "light" ? "light" : "dark";
+        const root = document.documentElement;
+        const theme = localStorage.getItem("pardis-theme");
+        const lang = localStorage.getItem("pardis-lang") === "en" ? "en" : "fa";
+        root.dataset.theme = theme === "light" ? "light" : "dark";
+        root.dataset.lang = lang;
+        root.lang = lang;
+        root.dir = lang === "en" ? "ltr" : "rtl";
       } catch (error) {
         document.documentElement.dataset.theme = "dark";
       }
@@ -48,10 +53,11 @@
         <nav class="nav-panel" id="site-nav" aria-label="ناوبری اصلی">
           <ul class="nav-list">
             <li><a class="nav-link" href="index.html">خانه</a></li>
-            <li><a class="nav-link" href="about.html">درباره من</a></li>
-            <li><a class="nav-link" href="projects.html">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="about.html" data-en="About me">درباره من</a></li>
+            <li><a class="nav-link" href="projects.html" data-en="Projects">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="skills.html">مهارت‌ها</a></li>
             <li><a class="nav-link" href="courses.html" aria-current="page">یادگیری</a></li>
-            <li><a class="nav-link" href="cv.html">رزومه</a></li>
+            <li><a class="nav-link" href="cv.html" data-en="Résumé">رزومه</a></li>
           </ul>
           <button
             class="theme-toggle"
@@ -64,7 +70,7 @@
             <span data-theme-label>پوسته‌ی روشن</span>
           </button>
 
-          <a class="btn btn-primary btn-sm header-cta" href="contact.html">تماس</a>
+          <a class="btn btn-primary btn-sm header-cta" href="contact.html" data-en="Contact">تماس</a>
         </nav>
       </div>
     </header>
@@ -74,12 +80,12 @@
         <div class="container">
           <nav class="breadcrumb" aria-label="مسیر صفحه">
             <a href="index.html">خانه</a>
-            <span>مسیر یادگیری</span>
+            <span data-en="Learning path">مسیر یادگیری</span>
           </nav>
-          <h1>مسیر یادگیری</h1>
+          <h1 data-en="Learning path">مسیر یادگیری</h1>
           <p
             class="lead"
-          >
+           data-en="The things I am learning right now, in order. Every path is a set of small steps that ends in something usable — the same way I learned Python.">
             چیزهایی که این روزها یاد می‌گیرم، به ترتیب. هر مسیر مجموعه‌ای از گام‌های کوچک است که به
             یک خروجی قابل استفاده می‌رسد — همان روشی که با آن پایتون یاد گرفتم.
           </p>
@@ -90,74 +96,74 @@
         <div class="container">
           <div class="course-list">
             <a class="course-row" href="courses/python-and-cli.html">
-              <span class="course-num">۰۱</span>
+              <span class="course-num" data-en="01">۰۱</span>
               <div class="course-body">
-                <h3>پایتون و ساخت اپلیکیشن CLI</h3>
-                <p>
+                <h3 data-en="Python &amp; building CLI apps">پایتون و ساخت اپلیکیشن CLI</h3>
+                <p data-en="From language basics to a complete command-line tool with arguments, tests and packaging.">
                   از مبانی زبان تا یک ابزار خط فرمان کامل با آرگومان، تست و بسته‌بندی.
                 </p>
               </div>
               <div class="course-tail">
-                <span class="badge">در حال یادگیری</span>
-                <span class="tag">۸ گام</span>
+                <span class="badge" data-en="In progress">در حال یادگیری</span>
+                <span class="tag" data-en="8 steps">۸ گام</span>
                 <span class="arrow" aria-hidden="true">←</span>
               </div>
             </a>
 
             <a class="course-row" href="courses/machine-learning.html">
-              <span class="course-num">۰۲</span>
+              <span class="course-num" data-en="02">۰۲</span>
               <div class="course-body">
-                <h3>شروع یادگیری ماشین</h3>
-                <p>
+                <h3 data-en="Getting started with machine learning">شروع یادگیری ماشین</h3>
+                <p data-en="Data, features, models and evaluation: the basic path to understanding why a model works.">
                   داده، ویژگی، مدل و ارزیابی؛ مسیر پایه‌ای برای فهمیدن اینکه مدل چرا کار می‌کند.
                 </p>
               </div>
               <div class="course-tail">
-                <span class="badge">در حال یادگیری</span>
-                <span class="tag">۱۰ گام</span>
+                <span class="badge" data-en="In progress">در حال یادگیری</span>
+                <span class="tag" data-en="10 steps">۱۰ گام</span>
                 <span class="arrow" aria-hidden="true">←</span>
               </div>
             </a>
 
             <div class="course-row">
-              <span class="course-num">۰۳</span>
+              <span class="course-num" data-en="03">۰۳</span>
               <div class="course-body">
-                <h3>Git و GitHub برای پروژه‌های شخصی</h3>
-                <p>
+                <h3 data-en="Git and GitHub for personal projects">Git و GitHub برای پروژه‌های شخصی</h3>
+                <p data-en="Readable commits, simple branching, pull requests and a README for every repository.">
                   کامیت خوانا، شاخه‌بندی ساده، پول‌ریکوئست و README برای هر مخزن.
                 </p>
               </div>
               <div class="course-tail">
-                <span class="badge badge--soft">به‌زودی</span>
-                <span class="tag">۶ گام</span>
+                <span class="badge badge--soft" data-en="Coming soon">به‌زودی</span>
+                <span class="tag" data-en="6 steps">۶ گام</span>
               </div>
             </div>
 
             <div class="course-row">
-              <span class="course-num">۰۴</span>
+              <span class="course-num" data-en="04">۰۴</span>
               <div class="course-body">
-                <h3>مبانی برنامه‌نویسی و الگوریتم</h3>
-                <p>
+                <h3 data-en="Programming and algorithm fundamentals">مبانی برنامه‌نویسی و الگوریتم</h3>
+                <p data-en="A review of my university courses with hands-on practice: data structures and simple algorithm analysis.">
                   مرور درس‌های دانشگاه با تمرین عملی؛ ساختار داده و تحلیل ساده‌ی الگوریتم.
                 </p>
               </div>
               <div class="course-tail">
-                <span class="badge badge--soft">به‌زودی</span>
-                <span class="tag">۸ گام</span>
+                <span class="badge badge--soft" data-en="Coming soon">به‌زودی</span>
+                <span class="tag" data-en="8 steps">۸ گام</span>
               </div>
             </div>
 
             <div class="course-row">
-              <span class="course-num">۰۵</span>
+              <span class="course-num" data-en="05">۰۵</span>
               <div class="course-body">
-                <h3>ابزارهای خط فرمان و لینوکس</h3>
-                <p>
+                <h3 data-en="Command-line and Linux tools">ابزارهای خط فرمان و لینوکس</h3>
+                <p data-en="Day-to-day terminal work: files, permissions, pipelines and bash scripts.">
                   کار روزمره با ترمینال: فایل، مجوزها، پایپ‌لاین و اسکریپت‌های bash.
                 </p>
               </div>
               <div class="course-tail">
-                <span class="badge badge--soft">به‌زودی</span>
-                <span class="tag">۶ گام</span>
+                <span class="badge badge--soft" data-en="Coming soon">به‌زودی</span>
+                <span class="tag" data-en="6 steps">۶ گام</span>
               </div>
             </div>
           </div>
@@ -168,29 +174,29 @@
         <div class="container">
           <div class="section-head">
             <div>
-              <span class="section-kicker">روش</span>
-              <h2>هر مسیر چطور پیش می‌رود</h2>
+              <span class="section-kicker" data-en="Method">روش</span>
+              <h2 data-en="How each path works">هر مسیر چطور پیش می‌رود</h2>
             </div>
           </div>
           <div class="features">
             <article class="feature">
-              <span class="num">۰۱</span>
-              <h3>یک مفهوم در هر گام</h3>
-              <p>
+              <span class="num" data-en="01">۰۱</span>
+              <h3 data-en="One concept per step">یک مفهوم در هر گام</h3>
+              <p data-en="Each step introduces only one new idea, which keeps the exercises finishable.">
                 هر گام فقط یک چیز تازه دارد؛ همین باعث می‌شود تمرین‌ها قابل تمام‌کردن بمانند.
               </p>
             </article>
             <article class="feature">
-              <span class="num">۰۲</span>
-              <h3>خروجی اجراشدنی</h3>
-              <p>
+              <span class="num" data-en="02">۰۲</span>
+              <h3 data-en="A runnable output">خروجی اجراشدنی</h3>
+              <p data-en="Every step ends with a file or script that actually runs, not just notes.">
                 پایان هر گام یک فایل یا اسکریپت است که واقعاً اجرا می‌شود، نه فقط یادداشت.
               </p>
             </article>
             <article class="feature">
-              <span class="num">۰۳</span>
-              <h3>ثبت در GitHub</h3>
-              <p>
+              <span class="num" data-en="03">۰۳</span>
+              <h3 data-en="Tracked on GitHub">ثبت در GitHub</h3>
+              <p data-en="Each path has a repository; the commit history shows how far I have got.">
                 هر مسیر یک مخزن دارد؛ تاریخ کامیت‌ها نشان می‌دهد کجا رسیده‌ام.
               </p>
             </article>
@@ -210,16 +216,16 @@
         <div>
           <p class="footer-title">صفحه‌ها</p>
           <ul class="footer-links">
-            <li><a href="about.html">درباره من</a></li>
-            <li><a href="projects.html">پروژه‌ها</a></li>
+            <li><a href="about.html" data-en="About me">درباره من</a></li>
+            <li><a href="projects.html" data-en="Projects">پروژه‌ها</a></li>
             <li><a href="courses.html">یادگیری</a></li>
-            <li><a href="cv.html">رزومه</a></li>
+            <li><a href="cv.html" data-en="Résumé">رزومه</a></li>
           </ul>
         </div>
         <div>
           <p class="footer-title">ارتباط</p>
           <ul class="footer-links">
-            <li><a href="mailto:aghamohammadrafipardis@gmail.com">ایمیل</a></li>
+            <li><a href="mailto:aghamohammadrafipardis@gmail.com" data-en="Email">ایمیل</a></li>
             <li>
               <a href="https://github.com/aghamohammadrafipardis-tech" target="_blank" rel="noopener"
                 >GitHub</a
@@ -234,7 +240,7 @@
                 >LinkedIn</a
               >
             </li>
-            <li><a href="contact.html">تماس</a></li>
+            <li><a href="contact.html" data-en="Contact">تماس</a></li>
           </ul>
         </div>
       </div>

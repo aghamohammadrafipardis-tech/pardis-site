@@ -18,10 +18,15 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="src/style.css" />
-    <script>
+        <script>
       try {
-        document.documentElement.dataset.theme =
-          localStorage.getItem("pardis-theme") === "light" ? "light" : "dark";
+        const root = document.documentElement;
+        const theme = localStorage.getItem("pardis-theme");
+        const lang = localStorage.getItem("pardis-lang") === "en" ? "en" : "fa";
+        root.dataset.theme = theme === "light" ? "light" : "dark";
+        root.dataset.lang = lang;
+        root.lang = lang;
+        root.dir = lang === "en" ? "ltr" : "rtl";
       } catch (error) {
         document.documentElement.dataset.theme = "dark";
       }
@@ -48,10 +53,11 @@
         <nav class="nav-panel" id="site-nav" aria-label="ناوبری اصلی">
           <ul class="nav-list">
             <li><a class="nav-link" href="index.html">خانه</a></li>
-            <li><a class="nav-link" href="about.html">درباره من</a></li>
-            <li><a class="nav-link" href="projects.html">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="about.html" data-en="About me">درباره من</a></li>
+            <li><a class="nav-link" href="projects.html" data-en="Projects">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="skills.html">مهارت‌ها</a></li>
             <li><a class="nav-link" href="courses.html">یادگیری</a></li>
-            <li><a class="nav-link" href="cv.html">رزومه</a></li>
+            <li><a class="nav-link" href="cv.html" data-en="Résumé">رزومه</a></li>
           </ul>
           <button
             class="theme-toggle"
@@ -64,7 +70,7 @@
             <span data-theme-label>پوسته‌ی روشن</span>
           </button>
 
-          <a class="btn btn-primary btn-sm header-cta" href="contact.html" aria-current="page">تماس</a>
+          <a class="btn btn-primary btn-sm header-cta" href="contact.html" aria-current="page" data-en="Contact">تماس</a>
         </nav>
       </div>
     </header>
@@ -74,12 +80,10 @@
         <div class="container">
           <nav class="breadcrumb" aria-label="مسیر صفحه">
             <a href="index.html">خانه</a>
-            <span>تماس</span>
+            <span data-en="Contact">تماس</span>
           </nav>
-          <h1>تماس</h1>
-          <p
-            class="lead"
-          >
+          <h1 data-en="Contact">تماس</h1>
+          <p class="lead" data-en="For questions about Python and CLI applications, a project collaboration or anything else, email is the simplest way. I am a BSc computer engineering student at Azad University, Khorasgan campus in Isfahan.">
             برای سؤال درباره‌ی پایتون و اپلیکیشن‌های CLI، همکاری روی یک پروژه یا هر چیز دیگری،
             ساده‌ترین راه ایمیل است. دانشجوی کارشناسی مهندسی کامپیوتر دانشگاه آزاد خوراسگان اصفهان هستم.
           </p>
@@ -89,28 +93,28 @@
       <section class="section">
         <div class="container contact-grid">
           <div>
-            <h2>ایمیل</h2>
+            <h2 data-en="Email">ایمیل</h2>
             <a class="contact-email" href="mailto:aghamohammadrafipardis@gmail.com"
               >aghamohammadrafipardis@gmail.com</a
             >
             <p
               class="muted small"
               style="margin-top: 14px"
-            >
+             data-en="I usually reply within a few days. If it is urgent, say so in the subject line.">
               معمولاً در چند روز پاسخ می‌دهم. اگر موضوع فوری است، در خط موضوع بنویس.
             </p>
 
             <div class="callout" style="margin-top: 26px">
               <p
-              >
-                💬 سؤال درباره‌ی <strong>پایتون</strong> و <strong>اپلیکیشن‌های CLI</strong>؟ همین
+               data-en="💬 A question about <strong>Python</strong> or <strong>CLI applications</strong>? Those are the areas where I have practised the most — just ask.">
+                💬 سؤال درباره‌ی <strong data-en="Python">پایتون</strong> و <strong data-en="CLI applications">اپلیکیشن‌های CLI</strong>؟ همین
                 موضوع‌هایی است که بیشترین تمرین را در آن‌ها دارم؛ بپرس.
               </p>
             </div>
           </div>
 
           <div>
-            <h2>جاهای دیگر</h2>
+            <h2 data-en="Elsewhere">جاهای دیگر</h2>
             <div class="link-list">
               <a
                 class="link-row"
@@ -122,11 +126,11 @@
                 <span>aghamohammadrafipardis-tech</span>
               </a>
               <a class="link-row" href="mailto:aghamohammadrafipardis@gmail.com">
-                <span>ایمیل</span>
+                <span data-en="Email">ایمیل</span>
                 <span>aghamohammadrafipardis@gmail.com</span>
               </a>
               <div class="link-row">
-                <span>موقعیت</span>
+                <span data-en="Location">موقعیت</span>
                 <span>Esfahan — Iran</span>
               </div>
               <a
@@ -150,11 +154,11 @@
             </div>
 
             <div class="sidebar-card" style="margin-top: 18px">
-              <h3>وقت پاسخ‌دهی</h3>
+              <h3 data-en="Response time">وقت پاسخ‌دهی</h3>
               <p
                 class="muted small"
                 style="margin-bottom: 0"
-              >
+               data-en="Usually 2 to 4 working days. For a project collaboration, send a short summary of the idea and your timeline so we can move faster.">
                 معمولاً ۲ تا ۴ روز کاری. برای همکاری پروژه‌ای، خلاصه‌ی کوتاهی از ایده و زمان‌بندی
                 بنویس تا سریع‌تر جلو برویم.
               </p>
@@ -175,16 +179,16 @@
         <div>
           <p class="footer-title">صفحه‌ها</p>
           <ul class="footer-links">
-            <li><a href="about.html">درباره من</a></li>
-            <li><a href="projects.html">پروژه‌ها</a></li>
+            <li><a href="about.html" data-en="About me">درباره من</a></li>
+            <li><a href="projects.html" data-en="Projects">پروژه‌ها</a></li>
             <li><a href="courses.html">یادگیری</a></li>
-            <li><a href="cv.html">رزومه</a></li>
+            <li><a href="cv.html" data-en="Résumé">رزومه</a></li>
           </ul>
         </div>
         <div>
           <p class="footer-title">ارتباط</p>
           <ul class="footer-links">
-            <li><a href="mailto:aghamohammadrafipardis@gmail.com">ایمیل</a></li>
+            <li><a href="mailto:aghamohammadrafipardis@gmail.com" data-en="Email">ایمیل</a></li>
             <li>
               <a href="https://github.com/aghamohammadrafipardis-tech" target="_blank" rel="noopener"
                 >GitHub</a
@@ -199,7 +203,7 @@
                 >LinkedIn</a
               >
             </li>
-            <li><a href="contact.html">تماس</a></li>
+            <li><a href="contact.html" data-en="Contact">تماس</a></li>
           </ul>
         </div>
       </div>

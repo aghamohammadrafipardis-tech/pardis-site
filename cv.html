@@ -3,10 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script>
+        <script>
       try {
-        document.documentElement.dataset.theme =
-          localStorage.getItem("pardis-theme") === "light" ? "light" : "dark";
+        const root = document.documentElement;
+        const theme = localStorage.getItem("pardis-theme");
+        const lang = localStorage.getItem("pardis-lang") === "en" ? "en" : "fa";
+        root.dataset.theme = theme === "light" ? "light" : "dark";
+        root.dataset.lang = lang;
+        root.lang = lang;
+        root.dir = lang === "en" ? "ltr" : "rtl";
       } catch (error) {
         document.documentElement.dataset.theme = "dark";
       }
@@ -47,10 +52,11 @@
         <nav class="nav-panel" id="site-nav" aria-label="ناوبری اصلی">
           <ul class="nav-list">
             <li><a class="nav-link" href="index.html">خانه</a></li>
-            <li><a class="nav-link" href="about.html">درباره من</a></li>
-            <li><a class="nav-link" href="projects.html">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="about.html" data-en="About me">درباره من</a></li>
+            <li><a class="nav-link" href="projects.html" data-en="Projects">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="skills.html">مهارت‌ها</a></li>
             <li><a class="nav-link" href="courses.html">یادگیری</a></li>
-            <li><a class="nav-link" href="cv.html" aria-current="page">رزومه</a></li>
+            <li><a class="nav-link" href="cv.html" aria-current="page" data-en="Résumé">رزومه</a></li>
           </ul>
           <button
             class="theme-toggle"
@@ -62,7 +68,7 @@
             <span class="icon" aria-hidden="true"></span>
             <span data-theme-label>پوسته‌ی روشن</span>
           </button>
-          <a class="btn btn-primary btn-sm header-cta" href="contact.html">تماس</a>
+          <a class="btn btn-primary btn-sm header-cta" href="contact.html" data-en="Contact">تماس</a>
         </nav>
       </div>
     </header>
@@ -72,23 +78,21 @@
         <div class="container">
           <nav class="breadcrumb" aria-label="مسیر صفحه">
             <a href="index.html">خانه</a>
-            <span>رزومه</span>
+            <span data-en="Résumé">رزومه</span>
           </nav>
-          <h1>رزومه</h1>
-          <p
-            class="lead"
-          >
+          <h1 data-en="Résumé">رزومه</h1>
+          <p class="lead" data-en="Pardis Aghamohammadrafi — BSc computer engineering student focused on Python development, interested in machine learning and artificial intelligence.">
             پردیس آقامحمدرفیع — دانشجوی کارشناسی مهندسی کامپیوتر با تمرکز بر توسعه با پایتون و علاقه‌مند به
             یادگیری ماشین و حوزه‌ی هوش مصنوعی.
           </p>
           <div class="hero-actions" style="margin-top: 18px">
             <a class="btn btn-primary" href="cv.pdf" download="Pardis-Aghamohammadrafi-CV.pdf"
-            >دانلود PDF</a
+             data-en="Download PDF">دانلود PDF</a
           >
             <a
               class="btn btn-ghost"
               href="mailto:aghamohammadrafipardis@gmail.com"
-              >درخواست رزومه با ایمیل</a
+               data-en="Request my résumé by email">درخواست رزومه با ایمیل</a
             >
           </div>
         </div>
@@ -98,7 +102,7 @@
         <div class="container">
           <div class="callout" style="margin-bottom: 38px">
             <p>
-              <strong>ایمیل:</strong>
+              <strong data-en="Email:">ایمیل:</strong>
               <a href="mailto:aghamohammadrafipardis@gmail.com" class="latin"
                 >aghamohammadrafipardis@gmail.com</a
               >
@@ -135,36 +139,36 @@
                 >kaggle.com/pardisrafi</a
               >
             </p>
-            <p><strong>موقعیت:</strong> <span>اصفهان، ایران</span></p>
+            <p><strong data-en="Location:">موقعیت:</strong> <span data-en="Isfahan, Iran">اصفهان، ایران</span></p>
           </div>
 
           <div class="grid-2" style="gap: 40px">
             <div>
-              <h2>تحصیلات</h2>
+              <h2 data-en="Education">تحصیلات</h2>
               <div class="timeline">
                 <div class="timeline-item">
-                  <span class="timeline-when">۱۴۰۴ — ۱۴۰۸ · ۲۰۲۵–۲۰۲۹</span>
-                  <h3>کارشناسی مهندسی کامپیوتر</h3>
-                  <p>
+                  <span class="timeline-when" data-en="2025 — 2029">۱۴۰۴ — ۱۴۰۸ · ۲۰۲۵–۲۰۲۹</span>
+                  <h3 data-en="BSc in Computer Engineering">کارشناسی مهندسی کامپیوتر</h3>
+                  <p data-en="Azad University, Khorasgan campus — Isfahan, Iran.">
                     دانشگاه آزاد اسلامی، واحد خوراسگان — اصفهان، ایران.
                   </p>
                 </div>
               </div>
 
-              <h2 style="margin-top: 34px">پروژه‌ها</h2>
+              <h2 style="margin-top: 34px" data-en="Projects">پروژه‌ها</h2>
               <div class="timeline">
                 <div class="timeline-item">
                   <span class="timeline-when"
-                    >یادگیری ماشین · پایتون</span
+                     data-en="Machine learning · Python">یادگیری ماشین · پایتون</span
                   >
-                  <h3>پیش‌بینی قیمت خودروهای کارکرده</h3>
+                  <h3 data-en="Used car price prediction">پیش‌بینی قیمت خودروهای کارکرده</h3>
                   <p
-                  >
+                   data-en="Exploratory analysis, cleaning and outlier removal, feature engineering, one-hot encoding and scaling with MinMaxScaler and StandardScaler.">
                     تحلیل اکتشافی داده، پاک‌سازی و حذف داده‌ی پرت، مهندسی ویژگی، رمزگذاری One-Hot و
                     مقیاس‌بندی با MinMaxScaler و StandardScaler.
                   </p>
                   <p
-                  >
+                   data-en="Linear, Ridge and polynomial (degree 2) regression compared, tuned with GridSearchCV and 5- and 10-fold cross-validation; result: <strong>R² = 0.9615</strong>.">
                     مقایسه‌ی رگرسیون خطی، Ridge و چندجمله‌ای (درجه ۲) با تنظیم GridSearchCV و
                     اعتبارسنجی ۵ و ۱۰ تایی؛ نتیجه: <strong>R² = 0.9615</strong>.
                   </p>
@@ -173,17 +177,17 @@
                       href="https://github.com/aghamohammadrafipardis-tech/car-price-prediction"
                       target="_blank"
                       rel="noopener"
-                      >مخزن پروژه ←</a
+                       data-en="Project repository →"><span data-en="Project repository →">مخزن پروژه ←</span></a
                     >
                   </p>
                 </div>
                 <div class="timeline-item">
                   <span class="timeline-when"
-                    >یادگیری ماشین · Jupyter</span
+                     data-en="Machine learning · Jupyter">یادگیری ماشین · Jupyter</span
                   >
-                  <h3>پیش‌بینی قیمت مسکن</h3>
+                  <h3 data-en="House price prediction">پیش‌بینی قیمت مسکن</h3>
                   <p
-                  >
+                   data-en="A notebook that explores a housing dataset, cleans it and compares regression models to predict sale prices.">
                     نوتبوک تحلیل دیتاست مسکن، پاک‌سازی داده و مقایسه‌ی مدل‌های رگرسیون برای پیش‌بینی
                     قیمت فروش.
                   </p>
@@ -192,15 +196,15 @@
                       href="https://github.com/aghamohammadrafipardis-tech/house-price"
                       target="_blank"
                       rel="noopener"
-                      >مخزن پروژه ←</a
+                       data-en="Project repository →"><span data-en="Project repository →">مخزن پروژه ←</span></a
                     >
                   </p>
                 </div>
                 <div class="timeline-item">
                   <span class="timeline-when">C# · .NET 8 · Windows Forms</span>
-                  <h3>مدیریت کتابخانه شخصی</h3>
+                  <h3 data-en="Personal library manager">مدیریت کتابخانه شخصی</h3>
                   <p
-                  >
+                   data-en="Final project of my programming course (team work): user login with hashed passwords (MD5), book CRUD, advanced search, statistics and CSV storage with UTF-8.">
                     پروژه‌ی پایانی درس برنامه‌نویسی (گروهی): ورود کاربر با رمز هش‌شده (MD5)،
                     CRUD کتاب‌ها، جست‌وجوی پیشرفته، آمار و ذخیره‌سازی CSV با UTF-8.
                   </p>
@@ -209,15 +213,15 @@
                       href="https://github.com/aghamohammadrafipardis-tech/personal-library-manager"
                       target="_blank"
                       rel="noopener"
-                      >مخزن پروژه ←</a
+                       data-en="Project repository →"><span data-en="Project repository →">مخزن پروژه ←</span></a
                     >
                   </p>
                 </div>
                 <div class="timeline-item">
                   <span class="timeline-when">Python · Pandas · CLI</span>
-                  <h3>مدیریت هزینه‌های شخصی</h3>
+                  <h3 data-en="Personal expense manager">مدیریت هزینه‌های شخصی</h3>
                   <p
-                  >
+                   data-en="A command-line app to log expenses with categories, show the latest expense, total each category and store everything in CSV behind an interactive menu.">
                     اپلیکیشن خط فرمان برای ثبت هزینه‌ها با دسته‌بندی، نمایش آخرین هزینه، جمع هر
                     دسته و ذخیره‌سازی CSV با منوی تعاملی.
                   </p>
@@ -226,15 +230,15 @@
                       href="https://github.com/aghamohammadrafipardis-tech/expense-manager"
                       target="_blank"
                       rel="noopener"
-                      >مخزن پروژه ←</a
+                       data-en="Project repository →"><span data-en="Project repository →">مخزن پروژه ←</span></a
                     >
                   </p>
                 </div>
                 <div class="timeline-item">
                   <span class="timeline-when">Python · CLI</span>
-                  <h3>دفترچه تلفن</h3>
+                  <h3 data-en="Phone book">دفترچه تلفن</h3>
                   <p
-                  >
+                   data-en="A command-line phone book for storing, organising and searching contact details.">
                     دفترچه تلفن خط فرمان برای ذخیره، سازمان‌دهی و جست‌وجوی اطلاعات تماس.
                   </p>
                   <p>
@@ -242,15 +246,15 @@
                       href="https://github.com/aghamohammadrafipardis-tech/phone-book"
                       target="_blank"
                       rel="noopener"
-                      >مخزن پروژه ←</a
+                       data-en="Project repository →"><span data-en="Project repository →">مخزن پروژه ←</span></a
                     >
                   </p>
                 </div>
                 <div class="timeline-item">
                   <span class="timeline-when">C# · Windows Forms</span>
-                  <h3>ماشین‌حساب ویندوز فرم</h3>
+                  <h3 data-en="Windows Forms calculator">ماشین‌حساب ویندوز فرم</h3>
                   <p
-                  >
+                   data-en="A desktop calculator with a graphical interface and button click event handling.">
                     ماشین‌حساب دسکتاپ با رابط گرافیکی و مدیریت رویداد کلیک دکمه‌ها.
                   </p>
                   <p>
@@ -258,7 +262,7 @@
                       href="https://github.com/aghamohammadrafipardis-tech/calculator"
                       target="_blank"
                       rel="noopener"
-                      >مخزن پروژه ←</a
+                       data-en="Project repository →"><span data-en="Project repository →">مخزن پروژه ←</span></a
                     >
                   </p>
                 </div>
@@ -266,16 +270,16 @@
             </div>
 
             <div>
-              <h2>مهارت‌ها</h2>
+              <h2 data-en="Skills">مهارت‌ها</h2>
               <div class="skill-group">
-                <h3>زبان‌های برنامه‌نویسی</h3>
+                <h3 data-en="Programming languages">زبان‌های برنامه‌نویسی</h3>
                 <div class="chips">
                   <span class="chip latin">Python</span>
                   <span class="chip latin">C#</span>
                 </div>
               </div>
               <div class="skill-group">
-                <h3>داده و یادگیری ماشین</h3>
+                <h3 data-en="Data &amp; machine learning">داده و یادگیری ماشین</h3>
                 <div class="chips">
                   <span class="chip latin">NumPy</span>
                   <span class="chip latin">Pandas</span>
@@ -286,14 +290,14 @@
                 </div>
               </div>
               <div class="skill-group">
-                <h3>مفاهیم</h3>
+                <h3 data-en="Concepts">مفاهیم</h3>
                 <div class="chips">
                   <span class="chip">EDA</span>
-                  <span class="chip">پاک‌سازی داده</span>
-                  <span class="chip">مهندسی ویژگی</span>
+                  <span class="chip" data-en="Data cleaning">پاک‌سازی داده</span>
+                  <span class="chip" data-en="Feature engineering">مهندسی ویژگی</span>
                   <span class="chip latin">One-Hot Encoding</span>
                   <span class="chip"
-                    >رگرسیون خطی · Ridge · چندجمله‌ای</span
+                     data-en="Linear · Ridge · polynomial regression">رگرسیون خطی · Ridge · چندجمله‌ای</span
                   >
                   <span class="chip latin">GridSearchCV</span>
                   <span class="chip">k-fold Cross-Validation</span>
@@ -301,7 +305,7 @@
                 </div>
               </div>
               <div class="skill-group">
-                <h3>ابزارها</h3>
+                <h3 data-en="Tools">ابزارها</h3>
                 <div class="chips">
                   <span class="chip latin">Git</span>
                   <span class="chip latin">GitHub</span>
@@ -311,7 +315,7 @@
                 </div>
               </div>
               <div class="skill-group">
-                <h3>سایر</h3>
+                <h3 data-en="Other">سایر</h3>
                 <div class="chips">
                   <span class="chip latin">OOP</span>
                   <span class="chip">Windows Forms</span>
@@ -322,7 +326,7 @@
                 </div>
               </div>
 
-              <h2 style="margin-top: 34px">گواهینامه‌ها</h2>
+              <h2 style="margin-top: 34px" data-en="Certificates">گواهینامه‌ها</h2>
               <div class="link-list">
                 <a
                   class="link-row"
@@ -349,7 +353,7 @@
                   rel="noopener"
                 >
                   <span
-                    >Git, GitHub and GitLab — فرادرس</span
+                     data-en="Git, GitHub and GitLab — Faradars">Git, GitHub and GitLab — فرادرس</span
                   >
                   <span>Sep 2026</span>
                 </a>
@@ -380,16 +384,16 @@
         <div>
           <p class="footer-title">صفحه‌ها</p>
           <ul class="footer-links">
-            <li><a href="about.html">درباره من</a></li>
-            <li><a href="projects.html">پروژه‌ها</a></li>
+            <li><a href="about.html" data-en="About me">درباره من</a></li>
+            <li><a href="projects.html" data-en="Projects">پروژه‌ها</a></li>
             <li><a href="courses.html">یادگیری</a></li>
-            <li><a href="cv.html">رزومه</a></li>
+            <li><a href="cv.html" data-en="Résumé">رزومه</a></li>
           </ul>
         </div>
         <div>
           <p class="footer-title">ارتباط</p>
           <ul class="footer-links">
-            <li><a href="mailto:aghamohammadrafipardis@gmail.com">ایمیل</a></li>
+            <li><a href="mailto:aghamohammadrafipardis@gmail.com" data-en="Email">ایمیل</a></li>
             <li>
               <a href="https://github.com/aghamohammadrafipardis-tech" target="_blank" rel="noopener"
                 >GitHub</a
@@ -403,7 +407,7 @@
                 >LinkedIn</a
               >
             </li>
-            <li><a href="contact.html">تماس</a></li>
+            <li><a href="contact.html" data-en="Contact">تماس</a></li>
           </ul>
         </div>
       </div>
