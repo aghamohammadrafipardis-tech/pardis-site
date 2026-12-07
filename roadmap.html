@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("pardis-theme") === "light" ? "light" : "dark";
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
+    <title>نقشه راه — Pardis Aghamohammadrafi</title>
+    <meta
+      name="description"
+      content="نقشه راه پردیس آقامحمدرفیع: ده فاز از پایتون و پایتون علمی تا ریاضیات هوش مصنوعی، پردازش تصویر، بینایی ماشین، یادگیری عمیق و تصاویر پزشکی."
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="نقشه راه — Pardis Aghamohammadrafi" />
+    <meta
+      property="og:description"
+      content="ده فاز یادگیری: از پایتون تا بینایی ماشین پزشکی."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">پ</span>
+          <span class="brand-text">
+            <strong>Pardis Aghamohammadrafi</strong>
+            <span>مهندسی کامپیوتر · پایتون</span>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          منو
+        </button>
+
+        <nav class="nav-panel" id="site-nav" aria-label="ناوبری اصلی">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">خانه</a></li>
+            <li><a class="nav-link" href="about.html">درباره من</a></li>
+            <li><a class="nav-link" href="projects.html">پروژه‌ها</a></li>
+            <li><a class="nav-link" href="courses.html">یادگیری</a></li>
+            <li><a class="nav-link" href="roadmap.html" aria-current="page">نقشه راه</a></li>
+            <li><a class="nav-link" href="cv.html">رزومه</a></li>
+          </ul>
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-pressed="false"
+            aria-label="تغییر پوسته‌ی روشن و تیره"
+          >
+            <span class="icon" aria-hidden="true"></span>
+            <span data-theme-label>پوسته‌ی روشن</span>
+          </button>
+          <a class="btn btn-primary btn-sm header-cta" href="contact.html">تماس</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="page-head">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="مسیر صفحه">
+            <a href="index.html">خانه</a>
+            <span>نقشه راه</span>
+          </nav>
+          <h1>نقشه راه</h1>
+          <p class="lead">
+            ده فاز از پایه‌ی پایتون تا یادگیری عمیق پزشکی؛ مسیری که قدم‌به‌قدم پیش می‌برم. هر فاز
+            روی فاز قبلی سوار می‌شود و با یک پروژه‌ی کوچک بسته می‌شود.
+          </p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker">ده فاز</span>
+              <h2>نقشه راه کلی</h2>
+            </div>
+            <p>هدف نهایی: بینایی ماشین پزشکی و پژوهش در حوزه‌ی هوش مصنوعی.</p>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-when">فاز ۱</span>
+              <h3>Python Programming</h3>
+              <p>پایه برنامه‌نویسی و حل مسئله</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-when">فاز ۲</span>
+              <h3>Scientific Python</h3>
+              <p>NumPy، Pandas، Matplotlib و SciPy</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-when">فاز ۳</span>
+              <h3>Mathematics for AI</h3>
+              <p>جبر خطی، آمار، احتمال و حسابان</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-when">فاز ۴</span>
+              <h3>Image Processing</h3>
+              <p>مبانی پردازش تصویر دیجیتال</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-when">فاز ۵</span>
+              <h3>Computer Vision</h3>
+              <p>OpenCV و تحلیل تصاویر</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-when">فاز ۶</span>
+              <h3>Machine Learning</h3>
+              <p>یادگیری ماشین و الگوریتم‌های کلاسیک</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-when">فاز ۷</span>
+              <h3>Deep Learning</h3>
+              <p>شبکه‌های عصبی و PyTorch</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-when">فاز ۸</span>
+              <h3>Medical Imaging</h3>
+              <p>تصاویر پزشکی و فرمت‌های تخصصی</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-when">فاز ۹</span>
+              <h3>Medical Deep Learning</h3>
+              <p>MONAI، U-Net و مدل‌های تخصصی پزشکی</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-when">فاز ۱۰</span>
+              <h3>Research &amp; Engineering</h3>
+              <p>پروژه‌های واقعی، مقاله و پورتفولیو</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tint">
+        <div class="container">
+          <div class="cta-band">
+            <div>
+              <h2>الان کجای نقشه‌ام؟</h2>
+              <p>
+                فازهای ۱، ۲ و ۶ را با پروژه پیش می‌برم و بعد از آن نوبت ریاضیات، پردازش تصویر و
+                یادگیری عمیق است. جزئیات هر مرحله را در صفحه‌ی یادگیری می‌نویسم.
+              </p>
+            </div>
+            <a class="btn btn-primary" href="courses.html">صفحه‌ی یادگیری</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-brand">Pardis Aghamohammadrafi</p>
+          <p class="muted small">
+            دانشجوی مهندسی کامپیوتر در اصفهان. این سایت محل پروژه‌ها و مسیر یادگیری من است.
+          </p>
+        </div>
+        <div>
+          <p class="footer-title">صفحه‌ها</p>
+          <ul class="footer-links">
+            <li><a href="about.html">درباره من</a></li>
+            <li><a href="projects.html">پروژه‌ها</a></li>
+            <li><a href="courses.html">یادگیری</a></li>
+            <li><a href="roadmap.html">نقشه راه</a></li>
+            <li><a href="cv.html">رزومه</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">ارتباط</p>
+          <ul class="footer-links">
+            <li><a href="mailto:aghamohammadrafipardis@gmail.com">ایمیل</a></li>
+            <li>
+              <a href="https://github.com/aghamohammadrafipardis-tech" target="_blank" rel="noopener"
+                >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/pardis-aghamohammadrafi"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              >
+            </li>
+            <li><a href="contact.html">تماس</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-note">
+        <span>© <span data-year>۱۴۰۵</span> Pardis Aghamohammadrafi — همه‌ی حقوق محفوظ است.</span>
+        <span>ساخته‌شده با پایتون، کنجکاوی و کمی نئون.</span>
+      </div>
+    </footer>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

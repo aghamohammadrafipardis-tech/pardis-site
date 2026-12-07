@@ -1655,57 +1655,6 @@ tbody tr:last-child td {
   }
 }
 
-/* =========================================================
-   زبان: فارسی / انگلیسی
-   ========================================================= */
-
-.lang-switch {
-  display: inline-flex;
-  align-items: center;
-  gap: 2px;
-  padding: 3px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--field-bg);
-}
-
-.lang-switch button {
-  border: 0;
-  background: transparent;
-  font: inherit;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  color: var(--ink-dim);
-  padding: 5px 11px;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: color 0.16s ease, background 0.2s ease, box-shadow 0.2s ease;
-}
-
-.lang-switch button:hover {
-  color: var(--ink);
-}
-
-.lang-switch button[aria-pressed="true"] {
-  background: var(--gradient);
-  color: var(--on-accent);
-  box-shadow: 0 0 16px rgba(255, 47, 208, 0.4);
-}
-
-:root[data-lang="en"] body {
-  line-height: 1.72;
-}
-
-:root[data-lang="en"] .hero-name-latin {
-  text-align: left;
-  letter-spacing: 0.12em;
-}
-
-:root[data-lang="en"] .eyebrow,
-:root[data-lang="en"] .section-kicker {
-  letter-spacing: 0.06em;
-}
 
 :root[data-lang="en"] .term-title {
   letter-spacing: 0.08em;
@@ -1917,14 +1866,6 @@ h1 {
     opacity: 0.4;
   }
 
-  .lang-switch {
-    width: 100%;
-  }
-
-  .lang-switch button {
-    flex: 1;
-  }
-
   .term,
   .cta-band {
     transform: none;
@@ -1947,8 +1888,7 @@ h1 {
 }
 
 @media print {
-  .butterfly,
-  .lang-switch {
+  .butterfly {
     display: none !important;
   }
 }

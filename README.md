@@ -1,8 +1,8 @@
 # Pardis Aghamohammadrafi — personal website
 
-Personal, bilingual (Persian / English) website of **Pardis Aghamohammadrafi** — computer
-engineering student at Azad University, Khorasgan (Isfahan), Python developer and machine
-learning learner.
+Personal website of **Pardis Aghamohammadrafi** — computer engineering student at Azad
+University, Khorasgan (Isfahan), Python developer and machine learning learner. The site is
+Persian and right-to-left.
 
 **Live site:** https://aghamohammadrafipardis-tech.github.io/pardis-site/
 
@@ -16,10 +16,12 @@ learning learner.
 | `courses.html` | Learning paths list |
 | `courses/python-and-cli.html` | Python & CLI applications — 8 steps |
 | `courses/machine-learning.html` | Getting started with machine learning — 10 steps |
-| `cv.html` | Résumé page |
+| `roadmap.html` | Learning roadmap — ten phases, from Python to medical deep learning |
+| `cv.html` | Résumé page, with the `cv.pdf` download |
+| `cv.pdf` | Résumé PDF (English) |
 | `contact.html` | Contact details |
 | `src/style.css` | Design tokens, dark/light neon themes, layout |
-| `src/main.js` | Navigation, FA/EN switch, theme switch, projects filter, butterfly animation |
+| `src/main.js` | Navigation, theme switch, projects filter, butterfly animation |
 
 ## Run locally
 
@@ -38,4 +40,6 @@ Opening `index.html` by double-clicking does not work, because the page loads
 - All asset paths are relative, so the site works from the `/pardis-site/` sub-path
   of GitHub Pages as well as from the domain root.
 - Privacy: phone number, date of birth and marital status are not published.
-- The résumé download link stays disabled until `cv.pdf` is added to the repository.
+- `cv.pdf` is typeset in English because the PDF embeds no Persian font; the Persian
+  résumé stays on `cv.html`.
+- If you edit `cv.html`, keep `cv.pdf` in sync by hand.
