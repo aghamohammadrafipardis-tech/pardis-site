@@ -1,44 +1,74 @@
-# Pardis Aghamohammadrafi — personal website
+# Pardis Aghamohammadrafi — Personal Website
 
-Personal website of **Pardis Aghamohammadrafi** — computer engineering student at Azad
-University, Khorasgan (Isfahan), Python developer and machine learning learner. The site is
-Persian and right-to-left.
+A bilingual-ready personal portfolio website showcasing my Python and machine learning projects, my learning path, and my CV. I'm a computer engineering undergraduate working toward medical computer vision research.
 
-**Live site:** https://aghamohammadrafipardis-tech.github.io/pardis-site/
+🔗 **Live site:** https://aghamohammadrafipardis-tech.github.io/pardis-site/index.html
 
-## What is inside
+## About
 
-| Path | Page |
-| --- | --- |
-| `index.html` | Home — hero, focus areas, featured projects, learning path |
-| `about.html` | About — background, learning path, goals |
-| `projects.html` | Six projects from GitHub, with tag filters |
-| `courses.html` | Learning paths list |
-| `courses/python-and-cli.html` | Python & CLI applications — 8 steps |
-| `courses/machine-learning.html` | Getting started with machine learning — 10 steps |
-| `cv.html` | Résumé page, with the `cv.pdf` download |
-| `cv.pdf` | Résumé PDF (English) |
-| `contact.html` | Contact details |
-| `src/style.css` | Design tokens, dark/light neon themes, layout |
-| `src/main.js` | Navigation, theme switch, projects filter, butterfly animation |
+This website is the home for my projects and learning journey. I'm a computer engineering student at Islamic Azad University, Khorasgan Branch (Isfahan, Iran). My long-term goal is to become a researcher and engineer in medical computer vision, and to pursue a master's degree in AI.
 
-## Run locally
+## Pages
 
-```sh
-bun dev-server.js 4321
+| Page | Description |
+|------|-------------|
+| Home | Introduction, focus areas, featured projects, current learning |
+| About | Background, education, goals |
+| Projects | Full list of projects with tech stack and results |
+| Learning | Learning paths (Python & CLI, Machine Learning) |
+| CV | Resume |
+| Contact | Ways to reach me |
+
+## Featured Projects
+
+- **Car Price Prediction**: comparison of linear, Ridge and polynomial regression with feature engineering, GridSearchCV and 5/10-fold cross-validation (R² = 0.9615). *scikit-learn*
+- **Personal Library Manager**: C# Windows Forms desktop app (.NET 8) with user login, MD5 hashing, book CRUD, advanced search and statistics; CSV storage.
+- **Expense Manager**: Python CLI app using Pandas for tracking expenses by category, with CSV storage and an interactive menu.
+
+## Features
+
+- Responsive, right-to-left (Persian) layout
+- Light and dark theme toggle
+- Accessible navigation (skip-to-content link)
+- SEO and Open Graph metadata
+- [add: English version, contact form, etc. if you build them]
+
+## Tech Stack
+
+- [HTML5, CSS3, JavaScript — adjust to what you actually used]
+- Hosted on GitHub Pages
+
+## Run Locally
+
+```bash
+git clone https://github.com/aghamohammadrafipardis-tech/pardis-site.git
+cd pardis-site
+python -m http.server 8000
 ```
 
-Then open http://127.0.0.1:4321
+Then open http://localhost:8000 in your browser.
 
-Opening `index.html` by double-clicking does not work, because the page loads
-`src/main.js` as an ES module.
+## Project Structure
 
-## Notes
+```
+pardis-site/
+├── index.html
+├── about.html
+├── projects.html
+├── courses.html
+├── courses/
+├── cv.html
+├── contact.html
+└── [css/ js/ assets/ — adjust to your actual folders]
+```
 
-- Static site only: no backend, no database, no build step on the host.
-- All asset paths are relative, so the site works from the `/pardis-site/` sub-path
-  of GitHub Pages as well as from the domain root.
-- Privacy: phone number, date of birth and marital status are not published.
-- `cv.pdf` is typeset in English because the PDF embeds no Persian font; the Persian
-  résumé stays on `cv.html`.
-- If you edit `cv.html`, keep `cv.pdf` in sync by hand.
+## Contact
+
+- Email: aghamohammadrafipardis@gmail.com
+- GitHub: [@aghamohammadrafipardis-tech](https://github.com/aghamohammadrafipardis-tech)
+- LinkedIn: [pardis-aghamohammadrafi](https://www.linkedin.com/in/pardis-aghamohammadrafi)
+
+## License
+
+© 2026 Pardis Aghamohammadrafi. All rights reserved.
+[or choose a license, e.g. MIT, if you want others to reuse the code]
