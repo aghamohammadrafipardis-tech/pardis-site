@@ -6,9 +6,6 @@
 
 [![Live Site](https://img.shields.io/badge/🔗_Live-Website-00c2a8?style=for-the-badge)](https://aghamohammadrafipardis-tech.github.io/pardis-site/index.html)
 ![GitHub Pages](https://img.shields.io/badge/Hosted_on-GitHub_Pages-181717?style=for-the-badge&logo=github)
-![Language](https://img.shields.io/badge/Language-فارسی_(RTL)-blue?style=for-the-badge)
-![Theme](https://img.shields.io/badge/Theme-Light_%7C_Dark-purple?style=for-the-badge)
-
 </div>
 
 ---
